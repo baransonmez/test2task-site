@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="test2task gizlilik politikası: toplanan kanıtlar, Jira kimlik bilgileri, yerel depolama, izinler, onay ve saklama.">
+  <title>Gizlilik Politikası | test2task</title>
+  <link rel="alternate" hreflang="en" href="https://baransonmez.github.io/test2task-site/privacy.html">
+  <link rel="alternate" hreflang="tr" href="https://baransonmez.github.io/test2task-site/tr/privacy.html">
+  <link rel="alternate" hreflang="x-default" href="https://baransonmez.github.io/test2task-site/privacy.html">
+  <link rel="icon" href="../icon.png" type="image/png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+  <header class="site-header"><a class="brand" href="./" aria-label="test2task ana sayfa"><img src="../icon.png" width="36" height="36" alt="">test2task</a><nav aria-label="Ana menü"><a href="./#how-it-works">Nasıl çalışır</a><a href="./support.html#setup">Kurulum</a><a href="./privacy.html" aria-current="page">Gizlilik</a><a href="./support.html">Destek</a><a class="lang-switch" href="../privacy.html" hreflang="en" lang="en">English</a></nav></header>
+  <main id="main" class="document"><h1>test2task Gizlilik Politikası</h1>
+<p>Son güncelleme: 2026-11-16</p>
+<p>Bu metin, <a href="https://baransonmez.github.io/test2task-site/privacy.html">İngilizce gizlilik politikasının</a> bilgilendirme amaçlı çevirisidir. İki sürüm arasında bir farklılık olması durumunda İngilizce sürüm geçerlidir.</p>
+<h2>Özet</h2>
+<p>test2task, kullanıcının yönettiği kanıt toplama ve Jira Server/Data Center işi oluşturma için bir Chrome eklentisidir. Verileri yerel olarak işler ve iş içeriğini ve seçtiğiniz kanıtları yapılandırdığınız Jira sunucusuna gönderir. Geliştiriciye yönelik telemetri, analiz veya geliştiricinin işlettiği veri toplama sunucuları yoktur ve kullanıcı verileri satılmaz.</p>
+<h2>Topladığımız veriler ve nedenleri</h2>
+<p>Eklenti, görünür özelliklerini sağlamak için aşağıdaki bilgileri işler:</p>
+<ul>
+<li>Kimlik doğrulama bilgileri: yapılandırdığınız Jira kullanıcı adı, parola veya kişisel erişim belirteci (PAT), kimlik doğrulama yöntemi ve Jira temel URL&#39;si. Kimlik bilgileri, Jira sunucunuza yapılan istekleri doğrulamak için kullanılır.</li>
+<li>Kullanıcının sağladığı iş metni ve ayarlar: özet, açıklama, etiketler, bileşenler, atanan, özel alanlar, şablonlar ve varsayılanlar. Bunlar kişisel bilgiler içerebilir.</li>
+<li>Web sitesi içeriği: ekran görüntüleri ve işaretlemeler, sessiz sekme videosu ve bir ek için seçilen isteğe bağlı sayfa localStorage anahtarları ve değerleri. Bunlar özel içerik, kişisel bilgiler veya gizli bilgiler içerebilir.</li>
+<li>Tarama etkinliği ve tanılama verileri: bir log kaydı sırasında yakalanan sayfa/istek URL&#39;leri, header&#39;lar ve gövdeler dahil ağ istekleri ve yanıtları, konsol uyarıları/hataları ve istisnalar. Bunlar kimlik bilgileri, kişisel bilgiler ve kaydedilen sekmedeki etkinliği içerebilir.</li>
+<li>İsteğe bağlı açıklama meta verileri: sayfa URL&#39;si, zaman ve tarayıcı bilgileri. Otomatik meta veri ekleme yeni ayarlarda varsayılan olarak KAPALIDIR; mevcut açık ayarlar korunur. Göndermeden önce iş metnini inceleyin.</li>
+<li>Yerel iş akışı durumu: taslaklar, kaydedilen kanıtlar, son işler geçmişi (en fazla 20 kayıt) ve öneriler (en fazla 12 kayıt).</li>
+</ul>
+<p>Bu bilgiler Jira bağlantınızı yapılandırmak ve test etmek, kanıt toplamak ve incelemek, yerel iş akışı durumunu sürdürmek, iş oluşturmak ve seçtiğiniz kanıtları eklemek için kullanılır. Reklam veya ilgisiz profilleme için kullanılmaz.</p>
+<h2>Toplama, onay ve inceleme</h2>
+<ul>
+<li>Log veya video kaydının ilk kullanımında, popup içinde görünür bir bilgilendirme neyin toplanacağını ve kaydın popup kapandıktan sonra da devam ettiğini açıklar. Kaydı başlat&#39;a tıklamadan önce Seçimimi hatırla&#39;yı işaretleyebilirsiniz. Bu onay loglar ve video için ayrı ayrı yerel olarak saklanır ve sonraki Kaydet tıklamalarının bilgilendirmeyi tekrarlamadan o özelliği başlatmasına izin verir. Kayıt asla otomatik başlamaz. Hatırlanan bir onay yoksa bilgilendirme her başlatmada görünür. Bilgilendirmeyi iptal etmek veya kapatmak hiçbir şey toplamaz ve onayı hatırlamaz.</li>
+<li>Ayarlar, bir sonraki kaydın yeniden sormasını sağlayan Kayıt onaylarını sıfırla seçeneğini sunar. Bu işlem etkin bir kaydı durdurmaz, tarayıcı izinlerini geri almaz veya kanıtları silmez. Bir özelliğin bilgilendirmesinde veya toplama kapsamında önemli değişiklikler o özellik için yeniden onay gerektirir. İşiniz bittiğinde kaydı açıkça durdurun.</li>
+<li>Kaydetme ve yükleme ayrı seçimlerdir. Log/video ek onay kutuları yeni bir kayıt için varsayılan olarak KAPALIDIR ve kaydedilmiş vazgeçme seçimlerini korur. Popup, bir kayıt mevcut olduğunda kayıt ayrıntılarını gösterir; temizlenmiş tanılama JSON&#39;unun incelenmesine/indirilmesine ve videonun önizlenmesine/indirilmesine izin verir.</li>
+<li>LocalStorage eki varsayılan olarak KAPALIDIR ve taslaklardan geri yüklenmez. Eklemeden önce bir anlık görüntü istemeniz, MASKELENMİŞ içeriğini popup&#39;ta incelemeniz ve hangi anahtarların dahil edileceğini seçmeniz gerekir. Gönderim, incelenen anlık görüntüyü kullanır; localStorage&#39;ı sessizce yeniden yakalamaz.</li>
+<li>Tanılama maskelemesi, header&#39;lar, gövdeler, URL&#39;ler, konsol mesajları ve localStorage anlık görüntülerindeki kimlik bilgisi alanlarını gizlemek için sezgisel yöntemler kullanır. Tanılama verileri ayrıca kısaltılabilir. Temizlemenin tüm kimlik bilgilerini, gizli bilgileri veya kişisel bilgileri kaldıracağı garanti edilmez. Paylaşmadan önce temizlenmiş JSON&#39;u inceleyin ve güvenli olmayan anahtarları veya kanıtları çıkarın.</li>
+<li>Ekran görüntüleri ve videolar, yakalanan sekmede görünen her şeyi açığa çıkarabilir; tanılama maskelemesinin görüntüleri veya videoyu temizlediğini varsaymayın.</li>
+</ul>
+<h2>Verilerin saklandığı yer</h2>
+<ul>
+<li>Ayarlar, kimlik bilgileri, isteğe bağlı sürümlü kayıt onayları, son işler geçmişi ve öneriler yerel olarak <code>chrome.storage.local</code> içinde saklanır. Hatırlanan onaylar, sıfırlanana veya bir bilgilendirme/kapsam değişikliğiyle geçersiz kılınana kadar tarayıcı yeniden başlatmalarında korunur; Jira&#39;ya yüklenmez. Bu, şifreli bir kimlik bilgisi kasası değil, yerel Chrome depolamasıdır.</li>
+<li>Taslaklar ve kayıtlar, mevcutsa <code>chrome.storage.session</code>, değilse yedek olarak <code>chrome.storage.local</code> kullanır. Kayıtlar temizlenene/sıfırlanana kadar veya oturum depolaması kullanılıyorsa tarayıcı oturumu sona erene kadar kalır. Yedek yerel veriler açıkça temizlenene/sıfırlanana kadar tarayıcı yeniden başlatmalarında korunabilir.</li>
+<li>Popup&#39;ı kapatmak kaydı durdurmaz veya kayıtlı kanıtları silmez. Artık gerekmediğinde taslakları ve kayıtları temizleyin/sıfırlayın. Yerel ayarlar/geçmiş, kaldırılana veya eklentinin yerel verileri silinene kadar kalır.</li>
+<li>İndirilen dışa aktarımlar sizin denetiminizdeki ayrı dosyalardır ve siz silene kadar kalır. Jira işleri ve ekleri, Jira sunucunuz tarafından kendi saklama politikalarına göre saklanır. Eklenti verilerini temizlemek indirilenleri veya Jira verilerini silmez.</li>
+</ul>
+<h2>Verilerin gönderildiği yer</h2>
+<ul>
+<li>Kimlik doğrulama, bağlantı testi, iş oluşturma ve seçilen kanıtların yüklenmesi dahil Jira API istekleri yalnızca yapılandırdığınız HTTPS Jira Server/Data Center temel URL&#39;sine gider. HTTP Jira URL&#39;leri reddedilir.</li>
+<li>Kimlik bilgilerinin veya kanıtların yönlendirilmiş bir uç noktaya iletilmesini önlemek için Jira yönlendirmeleri reddedilir. Varsa bağlam yolu dahil nihai HTTPS temel URL&#39;sini yapılandırın.</li>
+<li>Toplanan hiçbir veri geliştirici sunucularına, analiz sağlayıcılarına veya reklam hizmetlerine gönderilmez.</li>
+</ul>
+<h2>Veri paylaşımı</h2>
+<ul>
+<li>Geliştirici kullanıcı verilerini satmaz veya reklam ya da ilgisiz amaçlar için paylaşmaz.</li>
+<li>Sizin talimatınızla iş içeriği ve seçilen kanıtlar yapılandırdığınız Jira sunucusuyla paylaşılır. Yüklenen içerik, o Jira sunucusunun erişim kurallarına göre yetkili kullanıcılar ve yöneticiler tarafından görülebilir ve işletmecisinin politikalarına tabidir.</li>
+</ul>
+<h2>Chrome Web Mağazası Sınırlı Kullanım</h2>
+<p>test2task&#39;ın Google API&#39;lerinden alınan bilgileri kullanması ve aktarması, Sınırlı Kullanım gereksinimleri dahil Chrome Web Mağazası Kullanıcı Verileri Politikası&#39;na uygundur. Veriler yalnızca bu politikada açıklanan kullanıcıya yönelik özellikleri sağlamak için kullanılır.</p>
+<h2>Herkese açık web sitesi ve destek</h2>
+<p>Herkese açık belge sitesi ve destek takipçisi GitHub&#39;da barındırılır. Bunları ziyaret ettiğinizde veya bir destek kaydı açtığınızda, standart web sitesi istek bilgileri dahil bu etkileşimler GitHub tarafından <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Gizlilik Bildirimi</a> kapsamında işlenir. Belge sayfaları analiz komut dosyası içermez. Eklenti, toplanan kanıtları veya Jira kimlik bilgilerini bu siteye veya takipçiye otomatik olarak göndermez. Destek kayıtları herkese açıktır; yalnızca sentetik veya maskelenmiş bilgiler paylaşın.</p>
+<h2>İzinler</h2>
+<ul>
+<li><code>storage</code> ayarları ve iş akışı verilerini yerel olarak saklar; <code>activeTab</code> etkin sekme yakalaması için kullanıcı tarafından başlatılan erişim sağlar. Zorunlu bir <code>tabs</code> izni yoktur.</li>
+<li>İsteğe bağlı <code>scripting</code> izni, bir localStorage anlık görüntüsü istediğinizde çalışma zamanında istenir.</li>
+<li><code>debugger</code>, Chrome bunu isteğe bağlı izin olarak desteklemediği için zorunlu bir manifest iznidir. Yalnızca popup içinde açık onay verildikten sonra ağ/konsol kaydı için kullanılır. Eklentiyi kurmak veya güncellemek kendi başına kayıt başlatmaz.</li>
+<li><code>tabCapture</code> ve <code>offscreen</code>, popup kapandıktan sonra kaydın sürdürülmesi dahil yalnızca sekmeye ait sessiz videoyu destekler.</li>
+<li>Eklentinin Jira API istekleri yapabilmesi için kaydetme/test sırasında yapılandırılan Jira host&#39;u için isteğe bağlı host erişimi istenir. Varsayılan olarak tüm web sitelerine erişim yoktur.</li>
+</ul>
+<h2>Kullanıcı denetimi</h2>
+<ul>
+<li>Kanıt toplayıp toplamayacağınıza ve hangi kanıtların ekleneceğine siz karar verirsiniz. Yüklemeden önce iş metnini, temizlenmiş tanılama JSON&#39;unu, localStorage anahtarlarını, ekran görüntülerini ve videoyu inceleyin.</li>
+<li>Kayıtları durdurabilir, taslakları ve kaydedilen kanıtları temizleyebilir/sıfırlayabilir ve saklanan belirteci/parolayı kaldırmak için Kimlik bilgilerini temizle&#39;yi kullanabilirsiniz.</li>
+<li>Kimlik bilgilerini temizle, bir Jira belirtecini iptal etmez veya mevcut Jira işlerini ya da eklerini silmez. Belirteçleri Jira üzerinden iptal edin ve yüklenen içeriğin kaldırılmasını Jira yöneticinizden veya sunucu denetimlerinden isteyin. İndirilen dışa aktarımları ayrıca silin.</li>
+<li>İsteğe bağlı eklenti izinlerini Chrome üzerinden geri alabilirsiniz. Erişimi kaldırmak Jira&#39;ya zaten yüklenmiş içeriği silmez.</li>
+</ul>
+<h2>Bu politikadaki değişiklikler</h2>
+<p>Eklenti geliştikçe bu politikayı güncelleyebiliriz. Değişiklikler bu dosyaya yansıtılacaktır.</p>
+<h2>İletişim</h2>
+<p>Gizlilik soruları veya destek için <a href="https://github.com/baransonmez/test2task-site/issues">herkese açık test2task destek takipçisini</a> kullanın. Takipçi herkese açıktır: kimlik bilgilerini, kişisel bilgileri, özel URL&#39;leri veya gizli kanıtları paylaşmayın. Bir soru hassas ayrıntılar gerektiriyorsa, önce bu ayrıntıları kayda eklemeden özel bir iletişim kanalı isteyin.</p></main>
+  <footer class="site-footer"><span>test2task / Gizlilik politikası</span><a href="https://github.com/baransonmez/test2task-site/issues">Herkese açık destek takipçisi</a></footer>
+</body>
+</html>

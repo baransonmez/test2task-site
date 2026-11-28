@@ -80,8 +80,51 @@ nav a[aria-current] {
   color: var(--accent);
   text-decoration: underline;
 }
+nav a.lang-switch {
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--accent);
+  font-weight: 600;
+}
 .home {
   padding-bottom: 24px;
+}
+.walkthrough-video {
+  margin: 24px 0 0;
+}
+.walkthrough-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--line);
+  background: #173f33;
+}
+.walkthrough-video figcaption {
+  max-width: 850px;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.walkthrough-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  font-size: 14px;
+}
+.walkthrough-transcript {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  margin-top: 24px;
+}
+.walkthrough-transcript summary {
+  color: var(--accent);
+  cursor: pointer;
+}
+.walkthrough-transcript li {
+  padding: 8px 0;
+  max-width: 850px;
 }
 .eyebrow {
   margin: 0 0 16px;

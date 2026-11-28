@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Capture evidence, write a clear report, and create a Jira issue from your browser.
+
+00:00:05.000 --> 00:00:11.000
+Use your Jira Server / Data Center URL. Jira Cloud is not supported in this version.
+
+00:00:11.000 --> 00:00:16.000
+Enter your own token in Settings. The masked value shown here is a fictional placeholder.
+
+00:00:16.000 --> 00:00:21.000
+Test connection checks the configured Jira connection. This demo does not contact a real Jira server.
+
+00:00:21.000 --> 00:00:26.000
+Set defaults for your project and issue type. You can adjust them for each report.
+
+00:00:26.000 --> 00:00:30.000
+Save your settings before reporting. Credentials stay in local extension storage.
+
+00:00:30.000 --> 00:00:35.000
+Open the extension on the affected tab. Capture screenshot saves the visible part of the page.
+
+00:00:35.000 --> 00:00:39.000
+Review the captured screenshot. Use Annotate to point out the exact problem.
+
+00:00:39.000 --> 00:00:43.000
+Add an arrow to draw attention to the unexpected result.
+
+00:00:43.000 --> 00:00:48.000
+Add a short annotation, then click Save to keep the edited screenshot.
+
+00:00:48.000 --> 00:00:53.000
+Choose the project and issue type, then write a concise summary of the failure.
+
+00:00:53.000 --> 00:00:59.000
+Write steps to reproduce, the expected result, and what actually happened.
+
+00:00:59.000 --> 00:01:04.000
+Click Fill environment when you want URL, timestamp, and browser details in this report.
+
+00:01:04.000 --> 00:01:10.000
+Logs can capture network activity and console errors. Review the data and explicitly select it to attach.
+
+00:01:10.000 --> 00:01:15.000
+For motion bugs, record the active tab. Short recordings can also be exported as a GIF.
+
+00:01:15.000 --> 00:01:20.000
+Review the report and attachment choices, then click Create issue.
+
+00:01:20.000 --> 00:01:25.000
+A successful report shows a clickable issue key. This is a simulated issue, not a real Jira submission.
+
+00:01:25.000 --> 00:01:30.000
+test2task for Jira Server / Data Center. Review your evidence before sharing.

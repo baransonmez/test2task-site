@@ -9,6 +9,13 @@
       content="test2task helps QA engineers and developers capture screenshots, logs, and tab video, then create a Jira Server/Data Center issue with selected evidence."
     />
     <title>test2task | Capture evidence. Report to Jira.</title>
+    <link rel="alternate" hreflang="en" href="https://baransonmez.github.io/test2task-site/" />
+    <link rel="alternate" hreflang="tr" href="https://baransonmez.github.io/test2task-site/tr/" />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://baransonmez.github.io/test2task-site/"
+    />
     <link rel="icon" href="./icon.png" type="image/png" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
@@ -20,7 +27,8 @@
       >
       <nav aria-label="Main navigation">
         <a href="#how-it-works">How it works</a><a href="./support.html#setup">Setup</a
-        ><a href="./privacy.html">Privacy</a><a href="./support.html">Support</a>
+        ><a href="./privacy.html">Privacy</a><a href="./support.html">Support</a
+        ><a class="lang-switch" href="./tr/" hreflang="tr" lang="tr">Türkçe</a>
       </nav>
     </header>
     <main id="main" class="home">
@@ -33,8 +41,8 @@
             Center issue with the screenshots, logs, or video you choose to include.
           </p>
           <div class="home-links">
-            <a class="button" href="#how-it-works"
-              >See how it works <span aria-hidden="true">&darr;</span></a
+            <a class="button" href="#watch"
+              >Watch the 90-second guide <span aria-hidden="true">&darr;</span></a
             ><a class="text-link" href="./support.html#setup">Set up your Jira connection</a>
           </div>
           <p class="hero-note">
@@ -69,6 +77,81 @@
         <span>Jira Server / Data Center</span><span>HTTPS connection</span><span>Chrome 116+</span
         ><span class="compatibility-limit">Jira Cloud is not supported yet</span>
       </aside>
+
+      <section
+        id="watch"
+        class="site-section walkthrough-section"
+        aria-labelledby="walkthrough-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">A QUICK WALKTHROUGH</p>
+            <h2 id="walkthrough-title">Your first report, step by step.</h2>
+          </div>
+          <p>90 seconds. No sound needed. Follow the on-screen instructions.</p>
+        </div>
+        <figure class="walkthrough-video">
+          <video
+            controls
+            playsinline
+            preload="none"
+            width="1920"
+            height="1080"
+            poster="./videos/test2task-walkthrough-poster.png"
+            aria-label="How to use test2task: Jira setup, screenshot capture, annotation, and issue creation"
+            aria-describedby="walkthrough-note"
+          >
+            <source src="./videos/test2task-walkthrough.mp4" type="video/mp4" />
+            <track
+              kind="captions"
+              src="./videos/test2task-walkthrough.vtt"
+              srclang="en"
+              label="English"
+            />
+            Your browser does not support this player.
+            <a href="./videos/test2task-walkthrough.mp4">Download the walkthrough</a>.
+          </video>
+          <figcaption id="walkthrough-note">
+            Real extension interface, fictional test data, and simulated Jira responses. No live
+            Jira account is used. This guide is for Jira Server / Data Center, not Jira Cloud.
+          </figcaption>
+        </figure>
+        <p class="walkthrough-links">
+          <a href="./videos/test2task-walkthrough.mp4" download>Download video (MP4, about 4 MB)</a>
+          <a href="./videos/test2task-walkthrough.vtt" download>Download English captions</a>
+        </p>
+        <details class="walkthrough-transcript">
+          <summary>Read the walkthrough</summary>
+          <ol>
+            <li>
+              <strong>Connect Jira.</strong> In Settings, enter your final HTTPS Jira URL, including
+              a context path such as /jira if required. Use a personal access token where supported.
+              Test the connection, choose a project and issue type, and save your settings.
+            </li>
+            <li>
+              <strong>Capture and annotate.</strong> Open test2task on the affected tab and click
+              Capture. Review the visible-page screenshot. Use Annotate to add arrows or a short
+              label, then save the annotation. Remove screenshots you do not want to send.
+            </li>
+            <li>
+              <strong>Write a clear report.</strong> Enter a concise summary, reproduction steps,
+              expected behavior, and the actual result. Fill environment adds the current tab URL,
+              timestamp, and browser details when you choose.
+            </li>
+            <li>
+              <strong>Choose optional evidence.</strong> You can record network/console logs or
+              active-tab video without audio. Start and stop recording yourself. Review the evidence
+              before explicitly selecting it for attachment. Short videos can also be exported as
+              GIFs.
+            </li>
+            <li>
+              <strong>Create and follow up.</strong> Review the report and attachments, then click
+              Create issue. Open the returned issue-key link. If an attachment fails, check the
+              created issue before submitting another report.
+            </li>
+          </ol>
+        </details>
+      </section>
 
       <section id="how-it-works" class="site-section" aria-labelledby="workflow-title">
         <div class="section-intro">

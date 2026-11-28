@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="test2task’ı Jira Server/Data Center için kurun, ilk raporunuzu oluşturun ve kayıt, bağlantı ve ek sorunlarını giderin."
+    />
+    <title>Kurulum ve Destek | test2task</title>
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://baransonmez.github.io/test2task-site/support.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="tr"
+      href="https://baransonmez.github.io/test2task-site/tr/support.html"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://baransonmez.github.io/test2task-site/support.html"
+    />
+    <link rel="icon" href="../icon.png" type="image/png" />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">İçeriğe geç</a>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="test2task ana sayfa"
+        ><img src="../icon.png" width="36" height="36" alt="" />test2task</a
+      >
+      <nav aria-label="Ana menü">
+        <a href="./#how-it-works">Nasıl çalışır</a><a href="#setup">Kurulum</a
+        ><a href="./privacy.html">Gizlilik</a><a href="./support.html" aria-current="page">Destek</a
+        ><a class="lang-switch" href="../support.html" hreflang="en" lang="en">English</a>
+      </nav>
+    </header>
+    <main id="main" class="document guide">
+      <p class="eyebrow">KURULUM VE DESTEK</p>
+      <h1>İlk raporunuzu gönderin.</h1>
+      <p class="intro">
+        test2task Chrome’a zaten kuruluysa buradan başlayın. HTTPS üzerinden erişilen bir Jira
+        Server/Data Center sunucusuna ve iş oluşturma ile ek yükleme yetkisi olan bir hesaba
+        ihtiyacınız var. Jira Cloud henüz desteklenmiyor.
+      </p>
+      <p class="hint">
+        Eklentinin dilini Ayarlar sayfasının üst kısmındaki <strong>Dil</strong> seçeneğinden Türkçe
+        olarak ayarlayabilirsiniz. Varsayılan olarak tarayıcınızın dili kullanılır.
+      </p>
+      <nav class="guide-nav" aria-label="Rehber bölümleri">
+        <a href="#setup">Jira’yı bağlayın</a><a href="#first-report">İlk rapor</a
+        ><a href="#recording">Kayıt</a><a href="#troubleshooting">Sorun giderme</a
+        ><a href="#contact">Yardım alın</a>
+      </nav>
+
+      <section id="setup" aria-labelledby="setup-title">
+        <h2 id="setup-title">1. Jira’nızı bağlayın</h2>
+        <p>
+          Kimlik bilgilerini bu web sitesine veya herkese açık bir destek kaydına değil, eklentinin
+          Ayarlar sayfasına girin.
+        </p>
+        <ol class="guide-steps">
+          <li>
+            <strong>Popup’tan Ayarlar’ı açın.</strong> Nihai HTTPS Jira temel URL’sini girin.
+            Gerekiyorsa bağlam yolunu da ekleyin, örneğin
+            <code>https://jira.example.test/jira</code>. HTTP ve API yönlendirmeleri kabul edilmez.
+          </li>
+          <li>
+            <strong>Kimlik doğrulamayı seçin.</strong> Sunucunuz destekliyorsa Jira kişisel erişim
+            belirteci (PAT) kullanın. Kullanıcı adı/parola ile Basic kimlik doğrulama, bunu
+            gerektiren sunucular için bir yedektir. Yalnızca ihtiyaç duyduğunuz erişime sahip bir
+            hesap kullanın.
+          </li>
+          <li>
+            <strong>Projeyi ve iş türünü ayarlayın.</strong> Gerçek bir proje anahtarı ve o projede
+            bulunan bir iş türü (ör. Task veya Defect) kullanın. İsteğe bağlı etiket, bileşen,
+            öncelik ve atanan varsayılanlarını ilk testiniz için boş bırakabilirsiniz.
+          </li>
+          <li>
+            <strong>Bağlantıyı test edin, sonra kaydedin.</strong> Bağlantıyı test et, Jira’nızın
+            <code>/rest/api/2/myself</code> uç noktasını çağırır. İstendiğinde Chrome’un
+            yapılandırılan Jira kökenine erişmesine izin verin, ardından ayarları kaydedin.
+          </li>
+        </ol>
+        <p class="hint">
+          Bu belge sayfası Jira’ya bağlanmaz ve kimlik bilgilerinizi almaz. Kurum içi bir Jira’ya
+          erişim, kurumunuzun ağını veya VPN’ini gerektirebilir.
+        </p>
+      </section>
+
+      <section id="first-report" aria-labelledby="report-title">
+        <h2 id="report-title">2. Küçük bir test raporu oluşturun</h2>
+        <ol class="guide-steps">
+          <li>Test ettiğiniz web sayfasını açın ve test2task eklenti simgesine tıklayın.</li>
+          <li>
+            Kısa bir özet ve adımları, beklenen sonucu ve gerçekleşen sonucu içeren bir açıklama
+            girin. İş oluşturmayı denetlemek için isteğe bağlı ekler olmadan başlayın.
+          </li>
+          <li>
+            Projeyi ve iş türünü onaylayın. Jira ek değerler istiyorsa Daha fazla alan’ı açın ve
+            Alanları yükle’yi kullanın.
+          </li>
+          <li>İş oluştur’a tıklayın. Dönen iş bağlantısını açın ve raporu doğrulayın.</li>
+          <li>
+            İkinci bir rapor için ekran görüntüsü alın. Önizlemenin yanında yeniden adlandırın veya
+            kalem izi, ok ya da metin eklemek için İşaretle’yi açın, ardından İşaretlemeyi kaydet’e
+            tıklayın. Paylaşmak istemediğiniz ekran görüntülerini kaldırın.
+          </li>
+        </ol>
+        <p>
+          Görünen sekmenin yakalanması tam sayfa veya masaüstü yakalaması değildir. Bir iş
+          oluşturulduğu hâlde bir ek yüklenemezse iş bağlantısını saklayın ve yeniden göndermeyi
+          denemeden önce işi inceleyin.
+        </p>
+      </section>
+
+      <section id="recording" aria-labelledby="recording-title">
+        <h2 id="recording-title">3. Gerektiğinde log veya video ekleyin</h2>
+        <h3>Ağ ve konsol</h3>
+        <p>
+          Ağ ve konsol altındaki Kaydet’e tıklayın. İlk kullanımda bilgilendirmeyi okuyun ve Kaydı
+          başlat’ı seçin. Sorunu yeniden üretin, gerekirse popup’ı yeniden açın ve Durdur’a
+          tıklayın. Tanılama JSON’unu inceleyin veya indirin; yüklemek istiyorsanız Logları işe
+          ekle’yi açıkça işaretleyin.
+        </p>
+        <h3>Ekran videosu</h3>
+        <p>
+          Ekran videosu altındaki Kaydet’e tıklayın ve ilk kullanım bilgilendirmesini onaylayın.
+          Etkin sekme sessiz olarak kaydedilir. Kaydı durdurun, önizleyin veya indirin; ardından
+          Videoyu ekle’yi seçin ya da bir GIF dışa aktarıp onu açıkça seçin.
+        </p>
+        <aside class="notice">
+          <strong>Popup’ı kapatmak kaydı durdurmaz.</strong> İşiniz bittiğinde popup’ı yeniden açıp
+          Durdur’a basın veya kaydı temizleyin/sıfırlayın. Chrome kendi kayıt veya hata ayıklama
+          göstergelerini gösterebilir.
+        </aside>
+        <h3>Hatırlanan onaylar</h3>
+        <p>
+          Seçimimi hatırla, bu tarayıcıda o kayıt türü için ek bilgilendirmeyi atlar. Kaydı otomatik
+          olarak başlatmaz ve sonucu yükleme için seçmez. Bilgilendirmeyi yeniden göstermek için
+          Ayarlar &rarr; Ekran kaydı &rarr; Kayıt onaylarını sıfırla’yı kullanın. Onayları
+          sıfırlamak etkin bir kaydı durdurmaz veya Chrome izinlerini geri almaz.
+        </p>
+        <h3>Site depolaması</h3>
+        <p>
+          Rapor için faydalı değilse bunu kapalı tutun. Site depolamasını incele’ye tıklayın,
+          istenirse okuma ve scripting iznini onaylayın, belirli anahtarları seçin ve kullanmadan
+          önce JSON’u inceleyin. Hiçbir anahtar önceden seçili değildir. İncelenen bu anlık görüntü,
+          iş gönderimi sırasında yeni bir yakalamayla değiştirilmez.
+        </p>
+        <p>
+          Kimlik bilgisi maskelemesi sezgiseldir, eksiksiz değildir. Ekran görüntülerini veya
+          videoyu maskelemez. Tüm kanıtları inceleyin ve gizli bilgileri veya kişisel bilgileri
+          yüklemekten kaçının.
+        </p>
+      </section>
+
+      <section id="troubleshooting" aria-labelledby="troubleshooting-title">
+        <h2 id="troubleshooting-title">Sorun giderme</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Bağlantı testi 401, 403 veya 404 döndürüyor</summary>
+            <p>
+              <strong>401:</strong> seçili kimlik doğrulama yöntemini ve belirteci/kimlik
+              bilgilerini kontrol edin. <strong>403:</strong> hesap ve proje izinlerini kontrol
+              edin. <strong>404:</strong> temel URL’yi ve bağlam yolunu kontrol edin. Bir giriş
+              sayfasına veya başka bir yola yönlendiren URL yerine nihai HTTPS uç noktasını
+              kullanın.
+            </p>
+          </details>
+          <details>
+            <summary>Jira daha fazla alan istiyor veya bir iş türünü reddediyor</summary>
+            <p>
+              Seçili projede bulunan bir iş türü kullanın. Daha fazla alan bölümünde Jira’nın
+              zorunlu alanlarını yükleyin ve eksik değerleri doldurun. İlk test için o projede
+              bulunmayan isteğe bağlı varsayılanları kaldırın. Özel JSON, Jira API alan biçimlerine
+              uymalıdır.
+            </p>
+          </details>
+          <details>
+            <summary>Kaydet başlamıyor veya bir izin hatası görünüyor</summary>
+            <p>
+              Güncellemeden sonra test2task’ı <code>chrome://extensions</code> sayfasında yeniden
+              yükleyin/etkinleştirin ve istendiğinde Chrome’un izin uyarısını kabul edin. Onay
+              hatırlanmadıysa Kaydet’e, ardından Kaydı başlat’a tıklayın. Kısıtlı bir tarayıcı
+              sayfası yerine normal bir web sayfası deneyin. Loglar için hedef sekmedeki DevTools’u
+              kapatın ve yeniden denemeden önce diğer debugger oturumlarını durdurun.
+            </p>
+          </details>
+          <details>
+            <summary>Kayıt siyah görünüyor veya Jira’da oynatılmıyor</summary>
+            <p>
+              Bir yakalama sorununu Jira oynatıcı uyumluluğundan ayırt etmek için önce dosyanın
+              tamamını test2task’tan önizleyin veya indirin. WebM/MP4 için tarayıcı desteği değişir;
+              Ayarlar, desteklendiği yerde MP4 sunar ve WebM’e geri dönebilir. Tarayıcı tarafından
+              kısıtlanmış veya korunan içerik yakalanamayabilir. Bir sorunu bildirirken sentetik bir
+              yeniden üretme örneği ekleyin.
+            </p>
+          </details>
+          <details>
+            <summary>İş oluştu ama bir ek eksik</summary>
+            <p>
+              Hemen başka bir iş oluşturmak yerine iş bağlantısını ve ek uyarısını kontrol edin.
+              Eklenti her dosyayı 10 MB ile sınırlar ve Jira daha düşük bir sınıra sahip olabilir.
+              Mümkünse log/videoyu indirin ve gerekirse Jira üzerinden elle ekleyin. Büyük videolar
+              bayt parçalarına bölünmez.
+            </p>
+          </details>
+          <details>
+            <summary>Toplanan verileri veya kimlik bilgilerini nasıl temizlerim?</summary>
+            <p>
+              İşiniz bittiğinde tek tek yakalamaları temizleyin veya taslağı sıfırlayın.
+              Ayarlar’daki Kimlik bilgilerini temizle, saklanan Jira kimlik bilgilerini kaldırır
+              ancak Jira’daki belirteci iptal etmez. Belirteçleri Jira hesabınızdan ayrıca iptal
+              edin. Yerel silme, indirilen dosyaları veya Jira’ya zaten yüklenmiş içeriği silmez.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Hâlâ yardıma mı ihtiyacınız var?</h2>
+        <p>
+          Hatalar, sorular ve özellik istekleri için herkese açık GitHub takipçisini kullanın. Kayıt
+          açmak için bir GitHub hesabı gerekir. Kayıtları Türkçe veya İngilizce yazabilirsiniz.
+        </p>
+        <a class="button" href="https://github.com/baransonmez/test2task-site/issues/new/choose"
+          >Destek talebi açın <span aria-hidden="true">&rarr;</span></a
+        >
+        <aside class="notice" aria-label="Herkese açık veri uyarısı">
+          <strong>Destek kayıtları herkese açıktır.</strong> Parolaları, API belirteçlerini,
+          Authorization header’larını, maskelenmemiş logları, site depolaması anlık görüntülerini,
+          özel Jira URL’lerini veya gizli ekran görüntülerini/videoları asla paylaşmayın. Sentetik
+          veya maskelenmiş bir örnek kullanın.
+        </aside>
+        <p>
+          Eklenti ve Chrome sürümlerini, işletim sistemini, etkilenen özelliği, yeniden üretme
+          adımlarını ve temizlenmiş hata mesajını ekleyin. Gizlilikle ilgili bir soru için
+          <a href="./privacy.html">gizlilik politikasını</a> okuyun ve hassas ayrıntıları
+          paylaşmadan önce özel bir iletişim kanalı isteyin.
+        </p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <span>test2task / Jira Server ve Data Center</span>
+      <div><a href="./">Nasıl çalışır</a><a href="./privacy.html">Gizlilik politikası</a></div>
+    </footer>
+  </body>
+</html>
