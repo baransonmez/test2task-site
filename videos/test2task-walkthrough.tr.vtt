@@ -1,0 +1,55 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Kanıt toplayın, anlaşılır bir rapor yazın ve Jira talebini doğrudan tarayıcınızdan açın.
+
+00:00:05.000 --> 00:00:11.000
+Jira Server / Data Center adresinizi girin. Bu sürüm Jira Cloud’u desteklemiyor.
+
+00:00:11.000 --> 00:00:16.000
+Kendi token’ınızı Ayarlar’a girin. Burada görünen maskeli değer örnek amaçlıdır.
+
+00:00:16.000 --> 00:00:21.000
+Bağlantıyı dene, ayarladığınız Jira bağlantısını kontrol eder. Bu demo gerçek bir Jira sunucusuna bağlanmaz.
+
+00:00:21.000 --> 00:00:26.000
+Proje ve talep türü için varsayılanları girin; her raporda ayrıca değiştirebilirsiniz.
+
+00:00:26.000 --> 00:00:30.000
+Rapora başlamadan ayarlarınızı kaydedin. Giriş bilgileri eklentinin yerel depolamasında kalır.
+
+00:00:30.000 --> 00:00:35.000
+Eklentiyi hatanın olduğu sekmede açın. Görüntü al, sayfanın görünen kısmını kaydeder.
+
+00:00:35.000 --> 00:00:39.000
+Alınan görüntüyü kontrol edin. Sorunu tam olarak göstermek için Üzerinde işaretle’yi kullanın.
+
+00:00:39.000 --> 00:00:43.000
+Beklenmeyen sonuca dikkat çekmek için bir ok ekleyin.
+
+00:00:43.000 --> 00:00:48.000
+Kısa bir not yazın, ardından düzenlenmiş görüntüyü saklamak için Kaydet’e tıklayın.
+
+00:00:48.000 --> 00:00:53.000
+Proje ve talep türünü seçin, ardından hatayı kısa ve net bir özetle anlatın.
+
+00:00:53.000 --> 00:00:59.000
+Tekrarlama adımlarını, beklenen sonucu ve gerçekte ne olduğunu yazın.
+
+00:00:59.000 --> 00:01:04.000
+URL, saat ve tarayıcı bilgisinin rapora girmesini istediğinizde Ortam bilgisini ekle’ye tıklayın.
+
+00:01:04.000 --> 00:01:10.000
+Log kaydı ağ trafiğini ve konsol hatalarını toplar. Verilere göz atın ve eklemek için ayrıca seçin.
+
+00:01:10.000 --> 00:01:15.000
+Hareketli hatalar için sekmeyi videoya alın. Kısa kayıtları GIF’e de dönüştürebilirsiniz.
+
+00:01:15.000 --> 00:01:20.000
+Raporu ve ek seçimlerini kontrol edin, ardından Talep oluştur’a tıklayın.
+
+00:01:20.000 --> 00:01:25.000
+Başarılı bir raporda tıklanabilir talep anahtarı görünür. Bu örnek bir sonuçtur, Jira’ya gerçekten gönderilmedi.
+
+00:01:25.000 --> 00:01:30.000
+Jira Server / Data Center için test2task. Paylaşmadan önce kanıtlarınızı kontrol edin.
