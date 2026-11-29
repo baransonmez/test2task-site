@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+No need for a new issue: add screenshots, video or logs to the one that already exists.
+
+00:00:05.000 --> 00:00:10.000
+Capture your evidence as usual, then switch the form to Existing issue.
+
+00:00:10.000 --> 00:00:16.000
+Enter a key like QA-1042 or paste the link. test2task checks the issue and shows its summary and status.
+
+00:00:16.000 --> 00:00:22.000
+Write what you found on retest. Images appear as thumbnails in the comment; other files are linked.
+
+00:00:22.000 --> 00:00:27.000
+Screenshots in the report are uploaded. Tick video, GIF or logs to include them too.
+
+00:00:27.000 --> 00:00:32.000
+test2task uploads the files, then posts the comment. If only the comment fails, you can retry it.
+
+00:00:32.000 --> 00:00:37.000
+Recent issues in Settings marks the issues you added evidence to.

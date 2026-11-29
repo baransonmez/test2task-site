@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="test2task ile test ettiğiniz sayfanın ekran görüntüsünü, loglarını ve videosunu toplayın; seçtiğiniz kanıtlarla Jira Server/Data Center’da hemen talep açın."
+      content="test2task ile test ettiğiniz sayfanın ekran görüntüsünü, loglarını ve videosunu toplayın, Bug Catcher ile son saniyeleri kaçırmayın; seçtiğiniz kanıtlarla Jira Server/Data Center’da talep açın ya da mevcut talebe ekleyin."
     />
     <title>test2task | Kanıtı topla, Jira’ya taşı.</title>
     <link rel="alternate" hreflang="en" href="https://baransonmez.github.io/test2task-site/" />
@@ -42,7 +42,7 @@
           </p>
           <div class="home-links">
             <a class="button" href="#watch"
-              >90 saniyelik tanıtımı izleyin <span aria-hidden="true">&darr;</span></a
+              >Video rehberlerini izleyin <span aria-hidden="true">&darr;</span></a
             ><a class="text-link" href="./support.html#setup">Jira bağlantısını kurun</a>
           </div>
           <p class="hero-note">
@@ -52,21 +52,20 @@
         </div>
         <figure class="product-shot">
           <a
-            href="../images/report.png"
+            href="../images/report.tr.png"
             target="_blank"
             rel="noreferrer noopener"
             aria-label="test2task rapor ekranını tam boyutta açın"
             ><img
-              src="../images/report.png"
+              src="../images/report.tr.png"
               width="560"
               height="600"
-              alt="test2task eklenti penceresi: ekran görüntüsü ve kayıt düğmeleri, hata özeti, proje, talep türü, açıklama alanı ve talep oluşturma düğmesi."
+              alt="test2task eklenti penceresi: ekran görüntüsü, log ve video düğmeleri, Bug Catcher anahtarı, Yeni talep / Mevcut talep seçimi, hata özeti, proje, talep türü, açıklama alanı ve talep oluşturma düğmesi."
               fetchpriority="high"
           /></a>
           <figcaption>
-            Eklentinin gerçek arayüzü (İngilizce), örnek test verileriyle. Eklenti Türkçe de
-            kullanılabilir.
-            <a href="../images/report.png" target="_blank" rel="noreferrer noopener"
+            Eklentinin gerçek arayüzü, örnek test verileriyle.
+            <a href="../images/report.tr.png" target="_blank" rel="noreferrer noopener"
               >Tam boyutta görüntüle</a
             >
           </figcaption>
@@ -79,6 +78,7 @@
         ><span class="compatibility-limit">Jira Cloud şimdilik desteklenmiyor</span>
       </aside>
 
+      <!-- video-guides:start -->
       <section
         id="watch"
         class="site-section walkthrough-section"
@@ -86,15 +86,15 @@
       >
         <div class="section-heading">
           <div>
-            <p class="eyebrow">KISA TANITIM</p>
-            <h2 id="walkthrough-title">İlk raporunuz, adım adım.</h2>
+            <p class="eyebrow">VİDEO REHBERLERİ</p>
+            <h2 id="walkthrough-title">Birkaç dakikada öğrenin.</h2>
           </div>
           <p>
-            90 saniye sürer, ses gerekmez. Videodaki yazılar ve altyazılar Türkçe; yazılı anlatımı
-            hemen aşağıda bulabilirsiniz.
+            İlk raporunuzla başlayın, sonra ihtiyacınız olan özelliğin videosunu izleyin. Ses
+            gerekmez: ekrandaki yazılar ve altyazılar her adımı anlatır.
           </p>
         </div>
-        <figure class="walkthrough-video">
+        <article class="video-feature" id="video-walkthrough">
           <video
             controls
             playsinline
@@ -102,8 +102,7 @@
             width="1920"
             height="1080"
             poster="../videos/test2task-walkthrough-poster.tr.png"
-            aria-label="test2task kullanımı: Jira bağlantısı, ekran görüntüsü alma, işaretleme ve talep oluşturma"
-            aria-describedby="walkthrough-note"
+            aria-label="İlk raporunuz, adım adım"
           >
             <source src="../videos/test2task-walkthrough.tr.mp4" type="video/mp4" />
             <track
@@ -113,51 +112,301 @@
               label="Türkçe"
             />
             Tarayıcınız bu videoyu oynatamıyor.
-            <a href="../videos/test2task-walkthrough.tr.mp4">Videoyu indirin</a>.
+            <a href="../videos/test2task-walkthrough.tr.mp4">Videoyu indirin (MP4, 3,7 MB)</a>
           </video>
-          <figcaption id="walkthrough-note">
-            Eklentinin gerçek arayüzü; test verileri ve Jira yanıtları örnek amaçlıdır, gerçek bir
-            Jira hesabı kullanılmadı. Anlatılanlar Jira Cloud için değil, Jira Server / Data Center
-            için geçerlidir.
-          </figcaption>
-        </figure>
-        <p class="walkthrough-links">
-          <a href="../videos/test2task-walkthrough.tr.mp4" download
-            >Videoyu indirin (MP4, yaklaşık 4 MB)</a
-          >
-          <a href="../videos/test2task-walkthrough.tr.vtt" download>Altyazıyı indirin (VTT)</a>
+          <div class="video-copy">
+            <h3>İlk raporunuz, adım adım</h3>
+            <p class="video-meta">85 saniye</p>
+            <p>
+              Jira’yı bağlayın, ekran görüntüsü alıp işaretleyin, anlaşılır bir rapor yazın ve
+              talebi açın.
+            </p>
+            <details class="walkthrough-transcript">
+              <summary>Adımları okuyun</summary>
+              <ol>
+                <li>
+                  Kanıt toplayın, anlaşılır bir rapor yazın ve Jira talebini doğrudan tarayıcınızdan
+                  açın.
+                </li>
+                <li>
+                  Jira Server / Data Center adresinizi girin. Bu sürüm Jira Cloud’u desteklemiyor.
+                </li>
+                <li>
+                  Kendi token’ınızı Ayarlar’a girin. Burada görünen maskeli değer örnek amaçlıdır.
+                </li>
+                <li>
+                  Bağlantıyı dene, ayarladığınız Jira bağlantısını kontrol eder. Bu demo gerçek bir
+                  Jira sunucusuna bağlanmaz.
+                </li>
+                <li>
+                  Proje ve talep türü için varsayılanları girin; her raporda ayrıca
+                  değiştirebilirsiniz.
+                </li>
+                <li>
+                  Rapora başlamadan ayarlarınızı kaydedin. Giriş bilgileri eklentinin yerel
+                  depolamasında kalır.
+                </li>
+                <li>
+                  Eklentiyi hatanın olduğu sekmede açın. Görüntü al, sayfanın görünen kısmını
+                  kaydeder.
+                </li>
+                <li>
+                  Alınan görüntüyü kontrol edin. Sorunu tam olarak göstermek için Üzerinde
+                  işaretle’yi kullanın.
+                </li>
+                <li>Beklenmeyen sonuca dikkat çekmek için bir ok ekleyin.</li>
+                <li>
+                  Kısa bir not yazın, ardından düzenlenmiş görüntüyü saklamak için Kaydet’e
+                  tıklayın.
+                </li>
+                <li>
+                  Proje ve talep türünü seçin, ardından hatayı kısa ve net bir özetle anlatın.
+                </li>
+                <li>Tekrarlama adımlarını, beklenen sonucu ve gerçekte ne olduğunu yazın.</li>
+                <li>
+                  URL, saat ve tarayıcı bilgisinin rapora girmesini istediğinizde Ortam bilgisini
+                  ekle’ye tıklayın.
+                </li>
+                <li>
+                  Ağ logları, sekme videosu, GIF ve Bug Catcher isteğe bağlıdır. Her birinin kendi
+                  kısa videosu var.
+                </li>
+                <li>Raporu ve ek seçimlerini kontrol edin, ardından Talep oluştur’a tıklayın.</li>
+                <li>
+                  Başarılı bir raporda tıklanabilir talep anahtarı görünür. Bu örnek bir sonuçtur,
+                  Jira’ya gerçekten gönderilmedi.
+                </li>
+                <li>
+                  Jira Server / Data Center için test2task. Paylaşmadan önce kanıtlarınızı kontrol
+                  edin.
+                </li>
+              </ol>
+            </details>
+            <p class="walkthrough-links">
+              <a href="../videos/test2task-walkthrough.tr.mp4" download
+                >Videoyu indirin (MP4, 3,7 MB)</a
+              ><a href="../videos/test2task-walkthrough.tr.vtt" download>Altyazıyı indirin</a>
+            </p>
+          </div>
+        </article>
+        <div class="video-library">
+          <article class="video-card" id="video-evidence">
+            <video
+              controls
+              playsinline
+              preload="none"
+              width="1920"
+              height="1080"
+              poster="../videos/test2task-evidence-poster.tr.png"
+              aria-label="Loglar, sekme videosu ve GIF"
+            >
+              <source src="../videos/test2task-evidence.tr.mp4" type="video/mp4" />
+              <track
+                kind="captions"
+                src="../videos/test2task-evidence.tr.vtt"
+                srclang="tr"
+                label="Türkçe"
+              />
+              Tarayıcınız bu videoyu oynatamıyor.
+              <a href="../videos/test2task-evidence.tr.mp4">Videoyu indirin (MP4, 2,5 MB)</a>
+            </video>
+            <div class="video-copy">
+              <h3>Loglar, sekme videosu ve GIF</h3>
+              <p class="video-meta">52 saniye</p>
+              <p>
+                Ağ ve konsol hareketlerini kaydedin, sekmeyi sessiz olarak videoya alın, kısa bir
+                klibi GIF’e dönüştürün ve yalnızca seçtiğiniz site depolaması anahtarlarını
+                paylaşın.
+              </p>
+              <details class="walkthrough-transcript">
+                <summary>Adımları okuyun</summary>
+                <ol>
+                  <li>Ekran görüntüsü sonucu gösterir; loglar ve video oraya nasıl gelindiğini.</li>
+                  <li>
+                    İlk seferde test2task, kayıt başlamadan önce neleri kaydedeceğini açıklar.
+                  </li>
+                  <li>
+                    Kayıt sürerken hatayı tekrarlayın. Eklenti penceresini kapatsanız da kayıt devam
+                    eder.
+                  </li>
+                  <li>
+                    Durdur’a tıklayın. Özet, kaç isteğin başarısız olduğunu ve kaç hata
+                    kaydedildiğini gösterir.
+                  </li>
+                  <li>
+                    JSON’a göz at, talebe tam olarak neyin ekleneceğini gösterir. Token ve parolalar
+                    otomatik maskelenir.
+                  </li>
+                  <li>
+                    Ekran videosu yalnızca bu sekmeyi, sessiz olarak kaydeder. Sorunu gösterdikten
+                    sonra durdurun.
+                  </li>
+                  <li>
+                    Kaydı önizleyin ya da indirin; talebe eklemek için Videoyu ekle kutusunu
+                    işaretleyin.
+                  </li>
+                  <li>
+                    Her Jira sürümünde sayfa içinde oynayan hafif bir klip için GIF’e dönüştürün.
+                  </li>
+                  <li>
+                    Varsayılan olarak kapalıdır. localStorage’ın maskeli kopyasına göz atıp yalnızca
+                    geliştiricinin ihtiyaç duyduğu anahtarları seçin.
+                  </li>
+                  <li>
+                    Kanıtlar yalnızca sizin Jira’nıza ve yalnızca seçtikleriniz gider. Paylaşmadan
+                    önce kontrol edin.
+                  </li>
+                </ol>
+              </details>
+              <p class="walkthrough-links">
+                <a href="../videos/test2task-evidence.tr.mp4" download
+                  >Videoyu indirin (MP4, 2,5 MB)</a
+                ><a href="../videos/test2task-evidence.tr.vtt" download>Altyazıyı indirin</a>
+              </p>
+            </div>
+          </article>
+          <article class="video-card" id="video-bug-catcher">
+            <video
+              controls
+              playsinline
+              preload="none"
+              width="1920"
+              height="1080"
+              poster="../videos/test2task-bug-catcher-poster.tr.png"
+              aria-label="Bug Catcher: son 45 saniyeyi kaydedin"
+            >
+              <source src="../videos/test2task-bug-catcher.tr.mp4" type="video/mp4" />
+              <track
+                kind="captions"
+                src="../videos/test2task-bug-catcher.tr.vtt"
+                srclang="tr"
+                label="Türkçe"
+              />
+              Tarayıcınız bu videoyu oynatamıyor.
+              <a href="../videos/test2task-bug-catcher.tr.mp4">Videoyu indirin (MP4, 2,2 MB)</a>
+            </video>
+            <div class="video-copy">
+              <h3>Bug Catcher: son 45 saniyeyi kaydedin</h3>
+              <p class="video-meta">47 saniye</p>
+              <p>
+                Sekmenin son saniyelerini bellekte tutun, hatayı gördükten sonra tek kısayolla
+                kaydedin.
+              </p>
+              <details class="walkthrough-transcript">
+                <summary>Adımları okuyun</summary>
+                <ol>
+                  <li>
+                    Bug Catcher sekmenin son 45 saniyesini bellekte tutar; hatayı gördükten sonra
+                    kaydedebilirsiniz.
+                  </li>
+                  <li>Eklentiyi test ettiğiniz sekmede açın ve Bug Catcher’ı açın.</li>
+                  <li>
+                    Eski görüntüler sürekli silinir. Siz kaydetmeden hiçbir şey saklanmaz ya da
+                    gönderilmez. Ses kaydedilmez.
+                  </li>
+                  <li>
+                    Çalışırken araç çubuğu simgesinde REC yazar. Eklenti penceresini kapatıp teste
+                    devam edebilirsiniz.
+                  </li>
+                  <li>
+                    Alt+Shift+B’ye basın ya da pencereden kaydedin. Kısayolu Chrome ayarlarından
+                    değiştirebilirsiniz.
+                  </li>
+                  <li>
+                    Klip, ekran kaydı olarak hazır: izleyebilir, indirebilir ya da GIF’e
+                    dönüştürebilirsiniz.
+                  </li>
+                  <li>
+                    Klibi yeni bir talebe ya da Mevcut talep moduyla var olan bir talebe ekleyin.
+                  </li>
+                  <li>
+                    Ayarlar’dan 15 ile 90 saniye arasında seçim yapın. Kalite, klip Jira’nın dosya
+                    sınırına sığacak şekilde ayarlanır.
+                  </li>
+                  <li>
+                    Kapattığınızda bellekteki görüntü silinir. Sekme kapandığında da kendiliğinden
+                    kapanır.
+                  </li>
+                </ol>
+              </details>
+              <p class="walkthrough-links">
+                <a href="../videos/test2task-bug-catcher.tr.mp4" download
+                  >Videoyu indirin (MP4, 2,2 MB)</a
+                ><a href="../videos/test2task-bug-catcher.tr.vtt" download>Altyazıyı indirin</a>
+              </p>
+            </div>
+          </article>
+          <article class="video-card" id="video-existing-issue">
+            <video
+              controls
+              playsinline
+              preload="none"
+              width="1920"
+              height="1080"
+              poster="../videos/test2task-existing-issue-poster.tr.png"
+              aria-label="Mevcut talebe kanıt ekleyin"
+            >
+              <source src="../videos/test2task-existing-issue.tr.mp4" type="video/mp4" />
+              <track
+                kind="captions"
+                src="../videos/test2task-existing-issue.tr.vtt"
+                srclang="tr"
+                label="Türkçe"
+              />
+              Tarayıcınız bu videoyu oynatamıyor.
+              <a href="../videos/test2task-existing-issue.tr.mp4">Videoyu indirin (MP4, 1,5 MB)</a>
+            </video>
+            <div class="video-copy">
+              <h3>Mevcut talebe kanıt ekleyin</h3>
+              <p class="video-meta">37 saniye</p>
+              <p>
+                Tekrar testte aldığınız ekran görüntüsü, video ya da logları isteğe bağlı bir
+                yorumla var olan talebe ekleyin.
+              </p>
+              <details class="walkthrough-transcript">
+                <summary>Adımları okuyun</summary>
+                <ol>
+                  <li>
+                    Yeni talep açmanıza gerek yok: ekran görüntüsü, video ya da logları mevcut
+                    talebe ekleyin.
+                  </li>
+                  <li>
+                    Kanıtlarınızı her zamanki gibi toplayın, ardından formu Mevcut talep’e çevirin.
+                  </li>
+                  <li>
+                    QA-1042 gibi bir anahtar girin ya da bağlantıyı yapıştırın. test2task talebi
+                    kontrol edip özetini ve durumunu gösterir.
+                  </li>
+                  <li>
+                    Tekrar testte ne gördüğünüzü yazın. Görseller yorumda küçük resim olarak
+                    görünür, diğer dosyalar bağlantı olur.
+                  </li>
+                  <li>
+                    Rapordaki ekran görüntüleri yüklenir. Video, GIF ya da logları da eklemek için
+                    kutularını işaretleyin.
+                  </li>
+                  <li>
+                    test2task önce dosyaları yükler, sonra yorumu ekler. Yalnızca yorum başarısız
+                    olursa tekrar deneyebilirsiniz.
+                  </li>
+                  <li>Ayarlar’daki Son talepler listesi, kanıt eklediğiniz talepleri işaretler.</li>
+                </ol>
+              </details>
+              <p class="walkthrough-links">
+                <a href="../videos/test2task-existing-issue.tr.mp4" download
+                  >Videoyu indirin (MP4, 1,5 MB)</a
+                ><a href="../videos/test2task-existing-issue.tr.vtt" download>Altyazıyı indirin</a>
+              </p>
+            </div>
+          </article>
+        </div>
+        <p class="video-note">
+          Eklentinin gerçek arayüzü; test verileri ve Jira yanıtları örnek amaçlıdır, gerçek bir
+          Jira hesabı kullanılmadı. Jira Cloud için değil, Jira Server / Data Center için
+          geçerlidir.
         </p>
-        <details class="walkthrough-transcript">
-          <summary>Videonun yazılı anlatımı</summary>
-          <ol>
-            <li>
-              <strong>Jira’yı bağlayın.</strong> Ayarlar’a Jira’nın HTTPS adresini yazın; Jira /jira
-              gibi bir alt yolda çalışıyorsa onu da ekleyin. Sunucunuz destekliyorsa kişisel erişim
-              token’ı kullanın. Bağlantıyı deneyin, proje ve talep türünü seçip kaydedin.
-            </li>
-            <li>
-              <strong>Görüntüyü alın, işaretleyin.</strong> Sorunun olduğu sekmede test2task’ı açıp
-              Görüntü al’a tıklayın. Ok ya da kısa bir not eklemek için Üzerinde işaretle’yi
-              kullanıp kaydedin. Göndermek istemediğiniz görüntüleri kaldırın.
-            </li>
-            <li>
-              <strong>Anlaşılır bir rapor yazın.</strong> Kısa bir özet, tekrarlama adımları,
-              beklenen ve gerçekleşen sonucu yazın. Ortam bilgisini ekle düğmesi, sekmenin URL’sini,
-              saati ve tarayıcı bilgisini açıklamaya ekler.
-            </li>
-            <li>
-              <strong>Gerekirse ek kanıt toplayın.</strong> Ağ ve konsol loglarını ya da sekmenin
-              sessiz videosunu kaydedebilirsiniz. Kaydı siz başlatır, siz durdurursunuz. Talebe
-              eklemeden önce kayda göz atın. Kısa videoları GIF’e de dönüştürebilirsiniz.
-            </li>
-            <li>
-              <strong>Talebi açın.</strong> Raporu ve ekleri son kez kontrol edip Talep oluştur’a
-              tıklayın, ardından gelen talep bağlantısını açın. Bir dosya yüklenemediyse yeni talep
-              açmadan önce oluşturulan talebi kontrol edin.
-            </li>
-          </ol>
-        </details>
       </section>
+      <!-- video-guides:end -->
 
       <section id="how-it-works" class="site-section" aria-labelledby="workflow-title">
         <div class="section-intro">
@@ -188,7 +437,7 @@
               <h3>Sorunu yakalayın</h3>
               <p>
                 Sekmenin ekran görüntüsünü alın, ağ ve konsol hareketlerini kaydedin ya da sekmeyi
-                sessiz olarak videoya çekin. Kayıtları siz başlatır, siz durdurursunuz.
+                sessiz olarak videoya çekin. Anı mı kaçırdınız? Bug Catcher son 45 saniyeyi tutar.
               </p>
             </div>
           </li>
@@ -206,10 +455,10 @@
           <li>
             <span class="step-number" aria-hidden="true">04</span>
             <div>
-              <h3>Talebi açın</h3>
+              <h3>Talep açın ya da güncelleyin</h3>
               <p>
-                Raporu Jira’nıza gönderin ve gelen talep bağlantısını açın. Bir dosya yüklenemese
-                bile talep açılmış olabilir; yenisini oluşturmadan önce o bağlantıya bakın.
+                Raporu Jira’nıza gönderip gelen talep bağlantısını açın ya da kanıtları bir yorumla
+                birlikte mevcut bir talebe ekleyin.
               </p>
             </div>
           </li>
@@ -227,12 +476,12 @@
         <div class="evidence-layout">
           <figure class="wide-shot">
             <a
-              href="../images/annotate.png"
+              href="../images/annotate.tr.png"
               target="_blank"
               rel="noreferrer noopener"
               aria-label="İşaretleme ekranını tam boyutta açın"
               ><img
-                src="../images/annotate.png"
+                src="../images/annotate.tr.png"
                 width="1280"
                 height="800"
                 loading="lazy"
@@ -241,7 +490,7 @@
             /></a>
             <figcaption>
               Ekran görüntüsünü işaretleyin, dosyaya anlaşılır bir ad verin.
-              <a href="../images/annotate.png" target="_blank" rel="noreferrer noopener"
+              <a href="../images/annotate.tr.png" target="_blank" rel="noreferrer noopener"
                 >Tam boyutta görüntüle</a
               >
             </figcaption>
@@ -266,6 +515,21 @@
               <dd>
                 Açık sekmeyi sessiz olarak kaydedin; videoyu önizleyin, indirin veya GIF’e
                 dönüştürün. Tüm masaüstünü kaydetme ya da video düzenleme özelliği yoktur.
+              </dd>
+            </div>
+            <div>
+              <dt>Bug Catcher</dt>
+              <dd>
+                Sekmenin son 45 saniyesini bellekte tutar. Hatayı görünce Alt+Shift+B ile bu
+                saniyeleri kayıt olarak saklayın. Siz kaydetmeden hiçbir şey tutulmaz ya da
+                gönderilmez.
+              </dd>
+            </div>
+            <div>
+              <dt>Mevcut talepler</dt>
+              <dd>
+                Tekrar test mi ettiniz? Yeni ekran görüntüsü, video ya da logları, onlara bağlantı
+                veren bir yorumla mevcut talebe ekleyin.
               </dd>
             </div>
             <div>
@@ -295,6 +559,11 @@
               seferinde Kaydet’e basmanız gerekir.
             </li>
             <li>
+              <strong>Bug Catcher yalnızca bellekte çalışır.</strong> Siz bir sekmede açana kadar
+              kapalıdır. Yalnızca son saniyeler tutulur, siz kaydetmeden hiçbir şey yazılmaz ya da
+              gönderilmez; çalışırken REC etiketi görünür.
+            </li>
+            <li>
               <strong>Tanılama verilerine göz atabilirsiniz.</strong> JSON, URL, istek başlıkları ve
               konsol mesajlarındaki olası kimlik bilgileri kurallara göre maskelenir. Yine de
               paylaşmadan önce kontrol edin.
@@ -316,12 +585,12 @@
         </div>
         <figure class="diagnostic-shot">
           <a
-            href="../images/diagnostics.png"
+            href="../images/diagnostics.tr.png"
             target="_blank"
             rel="noreferrer noopener"
             aria-label="Tanılama kaydı ekranını tam boyutta açın"
             ><img
-              src="../images/diagnostics.png"
+              src="../images/diagnostics.tr.png"
               width="560"
               height="600"
               loading="lazy"
@@ -330,7 +599,7 @@
           /></a>
           <figcaption>
             Gerçek inceleme ekranı, örnek tanılama verileriyle.
-            <a href="../images/diagnostics.png" target="_blank" rel="noreferrer noopener"
+            <a href="../images/diagnostics.tr.png" target="_blank" rel="noreferrer noopener"
               >Tam boyutta görüntüle</a
             >
           </figcaption>
@@ -355,9 +624,29 @@
           <details>
             <summary>Eklenti penceresini kapatırsam ne olur?</summary>
             <p>
-              Süren log ve video kayıtları devam eder. İşiniz bitince test2task’ı yeniden açıp
-              Durdur’a basın ya da kaydı temizleyin. Pencereyi kapatmak kaydedilenleri silmez. Kaydı
-              talebe eklemeden önce göz atmayı unutmayın.
+              Süren log ve video kayıtları ile Bug Catcher çalışmaya devam eder. İşiniz bitince
+              test2task’ı yeniden açıp Durdur’a basın (ya da Bug Catcher’ı kapatın) veya kaydı
+              temizleyin. Pencereyi kapatmak kaydedilenleri silmez. Kaydı talebe eklemeden önce göz
+              atmayı unutmayın.
+            </p>
+          </details>
+          <details>
+            <summary>Bug Catcher sürekli kayıt mı yapıyor?</summary>
+            <p>
+              Yalnızca siz bir sekmede açtıktan sonra. Açıkken o sekmenin son 45 saniyesini
+              (Ayarlar’dan 15-90 saniye) bellekte tutar, daha eski görüntüleri sürekli siler. Siz
+              kaydetmeden hiçbir şey saklanmaz ya da yüklenmez; kaydedilen klip de ancak seçerseniz
+              talebe eklenir. Siz kapattığınızda, sekmeyi kapattığınızda ya da 60 dakika kayıt
+              yapılmadığında kapanır.
+            </p>
+          </details>
+          <details>
+            <summary>Var olan bir talebe kanıt ekleyebilir miyim?</summary>
+            <p>
+              Evet. Formu Mevcut talep’e çevirin, QA-1042 gibi bir anahtar girin ya da talep
+              bağlantısını yapıştırın ve isterseniz yorum yazın. test2task önce talebi kontrol eder,
+              dosyaları yükler, sonra yorumu ekler. O projede dosya ve yorum ekleme yetkiniz
+              olmalıdır.
             </p>
           </details>
           <details>
@@ -405,8 +694,8 @@
           <p class="eyebrow">TEST2TASK’I KURDUNUZ MU?</p>
           <h2 id="next-title">İşe bir bağlantı testiyle başlayın.</h2>
           <p>
-            Kurulum rehberi; giriş ayarlarını, ilk raporunuzu ve kayıt ya da yükleme sırasında
-            karşılaşılan sorunların çözümünü anlatır.
+            Kurulum rehberi; giriş ayarlarını, ilk raporunuzu, Bug Catcher’ı, mevcut talebe kanıt
+            eklemeyi ve kayıt ya da yükleme sırasında karşılaşılan sorunların çözümünü anlatır.
           </p>
         </div>
         <a class="button" href="./support.html#setup"

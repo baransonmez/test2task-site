@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="test2task’ı Jira Server/Data Center’a bağlayın, ilk raporunuzu gönderin; kayıt, bağlantı ve dosya ekleme sorunlarını çözün."
+      content="test2task’ı Jira Server/Data Center’a bağlayın, ilk raporunuzu gönderin, Bug Catcher’ı ve mevcut talebe kanıt eklemeyi öğrenin; kayıt, bağlantı ve dosya ekleme sorunlarını çözün."
     />
     <title>Kurulum ve Destek | test2task</title>
     <link
@@ -52,7 +52,8 @@
       </p>
       <nav class="guide-nav" aria-label="Rehber bölümleri">
         <a href="#setup">Jira bağlantısı</a><a href="#first-report">İlk rapor</a
-        ><a href="#recording">Kayıt</a><a href="#troubleshooting">Sorun giderme</a
+        ><a href="#recording">Kayıt</a><a href="#bug-catcher">Bug Catcher</a
+        ><a href="#existing-issue">Mevcut talepler</a><a href="#troubleshooting">Sorun giderme</a
         ><a href="#contact">Yardım</a>
       </nav>
 
@@ -160,6 +161,77 @@
         </p>
       </section>
 
+      <section id="bug-catcher" aria-labelledby="bug-catcher-title">
+        <h2 id="bug-catcher-title">4. Hatayı olduktan sonra yakalayın</h2>
+        <p>
+          Bug Catcher bir sekmenin son 45 saniyesini bellekte tutar; beklemediğiniz bir hatayı
+          yeniden üretmeye çalışmak yerine doğrudan kaydedebilirsiniz.
+          <a href="./#video-bug-catcher">Bug Catcher videosunu izleyin</a>.
+        </p>
+        <ol class="guide-steps">
+          <li>
+            <strong>Açın.</strong> Test ettiğiniz sekmede test2task’ı açıp Bug Catcher’ın yanındaki
+            <strong>Aç</strong>’a tıklayın. İlk seferde çıkan açıklamayı okuyun. Araç çubuğu
+            simgesinde REC etiketi belirir; Chrome da sekmenin paylaşıldığını ayrıca gösterir.
+          </li>
+          <li>
+            <strong>Teste devam edin.</strong> Eklenti penceresini kapatabilirsiniz. Bug Catcher
+            yalnızca son saniyeleri tutar, eski görüntüleri sürekli siler; hiçbir şey saklanmaz ya
+            da gönderilmez.
+          </li>
+          <li>
+            <strong>Hatayı görünce kaydedin.</strong>
+            <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>’ye basın ya da pencereden
+            <strong>Son 45 sn’yi kaydet</strong>’e tıklayın. Klip ekran kaydı olur: izleyin,
+            indirin, GIF’e dönüştürün ya da Videoyu ekle’yi işaretleyin.
+          </li>
+          <li>
+            <strong>Bitince kapatın.</strong> Kapattığınızda bellekteki görüntü silinir. Sekme
+            kapandığında ya da 60 dakika boyunca kayıt yapılmadığında da kendiliğinden kapanır.
+          </li>
+        </ol>
+        <p class="hint">
+          Süreyi (15, 30, 45, 60 ya da 90 saniye) Ayarlar &rarr; Ekran kaydı bölümünden, kısayolu
+          <code>chrome://extensions/shortcuts</code> sayfasından değiştirebilirsiniz. Kalite, tam
+          bir klip yaklaşık 8 MB olacak şekilde, yani Jira’nın genelde 10 MB olan sınırının altında
+          kalacak şekilde ayarlanır. Bug Catcher açıkken elle ekran kaydı yapılamaz; Chrome bir
+          sekmede aynı anda tek kayda izin verir.
+        </p>
+      </section>
+
+      <section id="existing-issue" aria-labelledby="existing-issue-title">
+        <h2 id="existing-issue-title">5. Mevcut talebe kanıt ekleyin</h2>
+        <p>
+          Tekrar testten sonra ya da açık bir talep için yeni kanıtınız olduğunda kullanın.
+          <a href="./#video-existing-issue">Mevcut talep videosunu izleyin</a>.
+        </p>
+        <ol class="guide-steps">
+          <li>Ekran görüntüsü, log ya da videoyu her zamanki gibi toplayın.</li>
+          <li>
+            Eklenti penceresinde <strong>Yeni talep</strong>’ten <strong>Mevcut talep</strong>’e
+            geçin.
+          </li>
+          <li>
+            <code>QA-1042</code> gibi bir anahtar girin, talep bağlantısını yapıştırın ya da son
+            taleplerden birini seçin. test2task talebi bulup özetini ve durumunu gösterir; böylece
+            kanıtlar yanlış talebe gitmez.
+          </li>
+          <li>
+            İsterseniz bir yorum yazın. Video, GIF ya da logları eklemek için kutularını
+            işaretleyin; rapordaki ekran görüntüleri yüklenir.
+          </li>
+          <li>
+            <strong>Talebe ekle</strong>’ye tıklayın. Önce dosyalar yüklenir, sonra onlara bağlantı
+            veren yorum eklenir (görseller küçük resim olarak görünür). Yalnızca yorum başarısız
+            olursa dosyaları yeniden yüklemek yerine Yorumu tekrar dene’yi kullanın.
+          </li>
+        </ol>
+        <p class="hint">
+          O projede Browse Projects, Create Attachments ve Add Comments izinleriniz olmalıdır.
+          Görsellerin yorumda görünmesi için Jira wiki biçimlendirmesi kullanılır.
+        </p>
+      </section>
+
       <section id="troubleshooting" aria-labelledby="troubleshooting-title">
         <h2 id="troubleshooting-title">Sorun giderme</h2>
         <div class="faq-list">
@@ -209,6 +281,25 @@
               Eklenti her dosyayı 10 MB ile sınırlar; Jira’nızın sınırı daha düşük olabilir.
               Mümkünse log veya videoyu indirip Jira’dan elle ekleyin. Büyük videolar parçalara
               bölünmez.
+            </p>
+          </details>
+          <details>
+            <summary>Bug Catcher açılmıyor ya da kısayol çalışmıyor</summary>
+            <p>
+              test2task’ı normal bir web sayfasında (Chrome ayar sayfalarında değil) açın ve Bug
+              Catcher’ı önce pencereden açın; kısayol yalnızca açıkken kayıt yapar. Açmadan önce
+              süren elle ekran kaydını durdurun. <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>’yi
+              başka bir eklenti kullanıyorsa <code>chrome://extensions/shortcuts</code> sayfasından
+              başka bir kısayol seçin. Bug Catcher tarayıcıda video kodlayabilen bir Chrome sürümü
+              gerektirir; kodlamanın desteklenmediğini söylüyorsa Chrome’u güncelleyin.
+            </p>
+          </details>
+          <details>
+            <summary>Mevcut talebe eklerken 403 ya da 404 hatası çıkıyor</summary>
+            <p>
+              <strong>404:</strong> anahtarı ve hesabınızın talebi görebildiğini kontrol edin.
+              <strong>403:</strong> hata mesajı eksik izni (Create Attachments ya da Add Comments)
+              söyler. Jira yöneticinizden o proje için bu izni isteyin.
             </p>
           </details>
           <details>

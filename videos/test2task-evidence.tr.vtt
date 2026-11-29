@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Ekran görüntüsü sonucu gösterir; loglar ve video oraya nasıl gelindiğini.
+
+00:00:05.000 --> 00:00:10.000
+İlk seferde test2task, kayıt başlamadan önce neleri kaydedeceğini açıklar.
+
+00:00:10.000 --> 00:00:15.000
+Kayıt sürerken hatayı tekrarlayın. Eklenti penceresini kapatsanız da kayıt devam eder.
+
+00:00:15.000 --> 00:00:20.000
+Durdur’a tıklayın. Özet, kaç isteğin başarısız olduğunu ve kaç hata kaydedildiğini gösterir.
+
+00:00:20.000 --> 00:00:26.000
+JSON’a göz at, talebe tam olarak neyin ekleneceğini gösterir. Token ve parolalar otomatik maskelenir.
+
+00:00:26.000 --> 00:00:31.000
+Ekran videosu yalnızca bu sekmeyi, sessiz olarak kaydeder. Sorunu gösterdikten sonra durdurun.
+
+00:00:31.000 --> 00:00:36.000
+Kaydı önizleyin ya da indirin; talebe eklemek için Videoyu ekle kutusunu işaretleyin.
+
+00:00:36.000 --> 00:00:41.000
+Her Jira sürümünde sayfa içinde oynayan hafif bir klip için GIF’e dönüştürün.
+
+00:00:41.000 --> 00:00:47.000
+Varsayılan olarak kapalıdır. localStorage’ın maskeli kopyasına göz atıp yalnızca geliştiricinin ihtiyaç duyduğu anahtarları seçin.
+
+00:00:47.000 --> 00:00:52.000
+Kanıtlar yalnızca sizin Jira’nıza ve yalnızca seçtikleriniz gider. Paylaşmadan önce kontrol edin.

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Set up test2task for Jira Server/Data Center, create your first report, and troubleshoot recording, connection, and attachment problems."
+      content="Set up test2task for Jira Server/Data Center, create your first report, use Bug Catcher, add evidence to existing issues, and troubleshoot recording, connection, and attachment problems."
     />
     <title>Setup and Support | test2task</title>
     <link
@@ -48,7 +48,8 @@
       </p>
       <nav class="guide-nav" aria-label="Guide sections">
         <a href="#setup">Connect Jira</a><a href="#first-report">First report</a
-        ><a href="#recording">Recording</a><a href="#troubleshooting">Troubleshooting</a
+        ><a href="#recording">Recording</a><a href="#bug-catcher">Bug Catcher</a
+        ><a href="#existing-issue">Existing issues</a><a href="#troubleshooting">Troubleshooting</a
         ><a href="#contact">Get help</a>
       </nav>
 
@@ -152,6 +153,74 @@
         </p>
       </section>
 
+      <section id="bug-catcher" aria-labelledby="bug-catcher-title">
+        <h2 id="bug-catcher-title">4. Catch a bug after it happens</h2>
+        <p>
+          Bug Catcher keeps the last 45 seconds of one tab in memory, so you can save a bug you did
+          not expect instead of trying to reproduce it.
+          <a href="./#video-bug-catcher">Watch the Bug Catcher video</a>.
+        </p>
+        <ol class="guide-steps">
+          <li>
+            <strong>Turn it on.</strong> Open test2task on the tab you are testing and click
+            <strong>Turn on</strong> next to Bug Catcher. Read the disclosure the first time. A REC
+            badge appears on the toolbar icon, and Chrome shows its own tab-sharing indicator.
+          </li>
+          <li>
+            <strong>Keep testing.</strong> You can close the popup. Bug Catcher keeps only the most
+            recent seconds and discards older video continuously; nothing is stored or sent.
+          </li>
+          <li>
+            <strong>Save when the bug appears.</strong> Press
+            <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>, or click
+            <strong>Save last 45 s</strong> in the popup. The clip becomes the screen recording:
+            preview it, download it, convert it to GIF, or tick Attach video.
+          </li>
+          <li>
+            <strong>Turn it off when done.</strong> Turning it off discards the video in memory. It
+            also turns off when the tab closes or after 60 minutes without a save.
+          </li>
+        </ol>
+        <p class="hint">
+          Change the window (15, 30, 45, 60 or 90 seconds) in Settings &rarr; Screen recording, and
+          the shortcut at <code>chrome://extensions/shortcuts</code>. Quality adjusts so a full clip
+          stays around 8 MB, under Jira&rsquo;s usual 10 MB limit. While Bug Catcher is on, manual
+          screen recording is unavailable because Chrome allows one capture per tab.
+        </p>
+      </section>
+
+      <section id="existing-issue" aria-labelledby="existing-issue-title">
+        <h2 id="existing-issue-title">5. Add evidence to an existing issue</h2>
+        <p>
+          Use this after a retest or when you have more evidence for an issue that is already open.
+          <a href="./#video-existing-issue">Watch the existing-issue video</a>.
+        </p>
+        <ol class="guide-steps">
+          <li>Capture screenshots, logs or video as usual.</li>
+          <li>
+            In the popup, switch from <strong>New issue</strong> to <strong>Existing issue</strong>.
+          </li>
+          <li>
+            Enter a key such as <code>QA-1042</code>, paste the issue link, or pick a recent issue.
+            test2task looks it up and shows its summary and status, so evidence does not go to the
+            wrong issue.
+          </li>
+          <li>
+            Optionally write a comment. Tick video, GIF or logs to include them; screenshots in the
+            report are uploaded.
+          </li>
+          <li>
+            Click <strong>Add to issue</strong>. Files upload first; then the comment is posted with
+            links to them (images as thumbnails). If only the comment fails, use Retry comment
+            instead of uploading again.
+          </li>
+        </ol>
+        <p class="hint">
+          You need the Browse Projects, Create Attachments and Add Comments permissions in that
+          project. Comments use Jira wiki markup to show the attached images.
+        </p>
+      </section>
+
       <section id="troubleshooting" aria-labelledby="troubleshooting-title">
         <h2 id="troubleshooting-title">Troubleshooting</h2>
         <div class="faq-list">
@@ -200,6 +269,26 @@
               immediately. The extension limits each file to 10 MB, and Jira can have a lower limit.
               Download logs/video when available and attach them manually through Jira if needed.
               Large videos are not split into byte fragments.
+            </p>
+          </details>
+          <details>
+            <summary>Bug Catcher does not turn on, or the shortcut does nothing</summary>
+            <p>
+              Open test2task on a normal web page (not a Chrome settings page) and turn Bug Catcher
+              on from the popup first; the shortcut only saves while it is on. Stop a manual screen
+              recording before turning it on. If another extension uses
+              <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>, choose a different shortcut at
+              <code>chrome://extensions/shortcuts</code>. Bug Catcher needs a Chrome version that
+              can encode video in the browser; update Chrome if it reports that encoding is
+              unsupported.
+            </p>
+          </details>
+          <details>
+            <summary>Adding to an existing issue says 403 or 404</summary>
+            <p>
+              <strong>404:</strong> check the key and that your account can see the issue.
+              <strong>403:</strong> the message names the missing permission (Create Attachments or
+              Add Comments). Ask your Jira administrator for it in that project.
             </p>
           </details>
           <details>

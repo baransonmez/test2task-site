@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Bug Catcher sekmenin son 45 saniyesini bellekte tutar; hatayı gördükten sonra kaydedebilirsiniz.
+
+00:00:06.000 --> 00:00:11.000
+Eklentiyi test ettiğiniz sekmede açın ve Bug Catcher’ı açın.
+
+00:00:11.000 --> 00:00:17.000
+Eski görüntüler sürekli silinir. Siz kaydetmeden hiçbir şey saklanmaz ya da gönderilmez. Ses kaydedilmez.
+
+00:00:17.000 --> 00:00:22.000
+Çalışırken araç çubuğu simgesinde REC yazar. Eklenti penceresini kapatıp teste devam edebilirsiniz.
+
+00:00:22.000 --> 00:00:27.000
+Alt+Shift+B’ye basın ya da pencereden kaydedin. Kısayolu Chrome ayarlarından değiştirebilirsiniz.
+
+00:00:27.000 --> 00:00:32.000
+Klip, ekran kaydı olarak hazır: izleyebilir, indirebilir ya da GIF’e dönüştürebilirsiniz.
+
+00:00:32.000 --> 00:00:37.000
+Klibi yeni bir talebe ya da Mevcut talep moduyla var olan bir talebe ekleyin.
+
+00:00:37.000 --> 00:00:42.000
+Ayarlar’dan 15 ile 90 saniye arasında seçim yapın. Kalite, klip Jira’nın dosya sınırına sığacak şekilde ayarlanır.
+
+00:00:42.000 --> 00:00:47.000
+Kapattığınızda bellekteki görüntü silinir. Sekme kapandığında da kendiliğinden kapanır.

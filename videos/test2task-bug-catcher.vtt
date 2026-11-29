@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Bug Catcher keeps the last 45 seconds of a tab in memory, so you can save a bug after it happens.
+
+00:00:06.000 --> 00:00:11.000
+Open the extension on the tab you are testing and turn Bug Catcher on.
+
+00:00:11.000 --> 00:00:17.000
+Older video is discarded continuously. Nothing is stored or sent until you choose to save. No audio.
+
+00:00:17.000 --> 00:00:22.000
+While it runs, the toolbar icon shows REC. You can close the popup and keep testing.
+
+00:00:22.000 --> 00:00:27.000
+Press Alt+Shift+B, or click Save in the popup. You can change the shortcut in Chrome.
+
+00:00:27.000 --> 00:00:32.000
+The clip becomes the current screen recording, ready to preview, download or convert to GIF.
+
+00:00:32.000 --> 00:00:37.000
+Attach the clip to a new issue, or to an existing issue with Existing issue mode.
+
+00:00:37.000 --> 00:00:42.000
+Settings let you keep 15 to 90 seconds. Quality adjusts so clips fit Jira’s attachment limit.
+
+00:00:42.000 --> 00:00:47.000
+Turning it off discards the video in memory. It also turns off by itself when the tab closes.

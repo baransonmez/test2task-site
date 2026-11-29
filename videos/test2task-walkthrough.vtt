@@ -19,7 +19,7 @@ Set defaults for your project and issue type. You can adjust them for each repor
 Save your settings before reporting. Credentials stay in local extension storage.
 
 00:00:30.000 --> 00:00:35.000
-Open the extension on the affected tab. Capture screenshot saves the visible part of the page.
+Open the extension on the affected tab. Capture saves the visible part of the page.
 
 00:00:35.000 --> 00:00:39.000
 Review the captured screenshot. Use Annotate to point out the exact problem.
@@ -40,16 +40,13 @@ Write steps to reproduce, the expected result, and what actually happened.
 Click Fill environment when you want URL, timestamp, and browser details in this report.
 
 00:01:04.000 --> 00:01:10.000
-Logs can capture network activity and console errors. Review the data and explicitly select it to attach.
+Network logs, tab video, GIFs and Bug Catcher are optional. Each one has its own short video.
 
 00:01:10.000 --> 00:01:15.000
-For motion bugs, record the active tab. Short recordings can also be exported as a GIF.
-
-00:01:15.000 --> 00:01:20.000
 Review the report and attachment choices, then click Create issue.
 
-00:01:20.000 --> 00:01:25.000
+00:01:15.000 --> 00:01:20.000
 A successful report shows a clickable issue key. This is a simulated issue, not a real Jira submission.
 
-00:01:25.000 --> 00:01:30.000
+00:01:20.000 --> 00:01:25.000
 test2task for Jira Server / Data Center. Review your evidence before sharing.

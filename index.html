@@ -6,7 +6,7 @@
     <meta name="google-site-verification" content="DhwY6eS0MBfZcnlxAOYPN2sns7Tx2YX-SbjWnmGzDsA" />
     <meta
       name="description"
-      content="test2task helps QA engineers and developers capture screenshots, logs, and tab video, then create a Jira Server/Data Center issue with selected evidence."
+      content="test2task helps QA engineers and developers capture screenshots, logs, and tab video, keep the last seconds of a tab with Bug Catcher, and create or update Jira Server/Data Center issues with selected evidence."
     />
     <title>test2task | Capture evidence. Report to Jira.</title>
     <link rel="alternate" hreflang="en" href="https://baransonmez.github.io/test2task-site/" />
@@ -42,7 +42,7 @@
           </p>
           <div class="home-links">
             <a class="button" href="#watch"
-              >Watch the 90-second guide <span aria-hidden="true">&darr;</span></a
+              >Watch the video guides <span aria-hidden="true">&darr;</span></a
             ><a class="text-link" href="./support.html#setup">Set up your Jira connection</a>
           </div>
           <p class="hero-note">
@@ -60,7 +60,7 @@
               src="./images/report.png"
               width="560"
               height="600"
-              alt="test2task popup with screenshot and recording controls, a bug summary, project, issue type, description, and Create issue button."
+              alt="test2task popup with screenshot, log and video controls, the Bug Catcher switch, a New issue / Existing issue toggle, a bug summary, project, issue type, description, and Create issue button."
               fetchpriority="high"
           /></a>
           <figcaption>
@@ -78,6 +78,7 @@
         ><span class="compatibility-limit">Jira Cloud is not supported yet</span>
       </aside>
 
+      <!-- video-guides:start -->
       <section
         id="watch"
         class="site-section walkthrough-section"
@@ -85,12 +86,15 @@
       >
         <div class="section-heading">
           <div>
-            <p class="eyebrow">A QUICK WALKTHROUGH</p>
-            <h2 id="walkthrough-title">Your first report, step by step.</h2>
+            <p class="eyebrow">VIDEO GUIDES</p>
+            <h2 id="walkthrough-title">Learn it in a few minutes.</h2>
           </div>
-          <p>90 seconds. No sound needed. Follow the on-screen instructions.</p>
+          <p>
+            Start with your first report, then watch the feature you need. No sound needed:
+            on-screen text and captions explain each step.
+          </p>
         </div>
-        <figure class="walkthrough-video">
+        <article class="video-feature" id="video-walkthrough">
           <video
             controls
             playsinline
@@ -98,8 +102,7 @@
             width="1920"
             height="1080"
             poster="./videos/test2task-walkthrough-poster.png"
-            aria-label="How to use test2task: Jira setup, screenshot capture, annotation, and issue creation"
-            aria-describedby="walkthrough-note"
+            aria-label="Your first report, step by step"
           >
             <source src="./videos/test2task-walkthrough.mp4" type="video/mp4" />
             <track
@@ -108,50 +111,291 @@
               srclang="en"
               label="English"
             />
-            Your browser does not support this player.
-            <a href="./videos/test2task-walkthrough.mp4">Download the walkthrough</a>.
+            Your browser cannot play this video.
+            <a href="./videos/test2task-walkthrough.mp4">Download video (MP4, 3.7 MB)</a>
           </video>
-          <figcaption id="walkthrough-note">
-            Real extension interface, fictional test data, and simulated Jira responses. No live
-            Jira account is used. This guide is for Jira Server / Data Center, not Jira Cloud.
-          </figcaption>
-        </figure>
-        <p class="walkthrough-links">
-          <a href="./videos/test2task-walkthrough.mp4" download>Download video (MP4, about 4 MB)</a>
-          <a href="./videos/test2task-walkthrough.vtt" download>Download English captions</a>
+          <div class="video-copy">
+            <h3>Your first report, step by step</h3>
+            <p class="video-meta">85 seconds</p>
+            <p>
+              Connect Jira, capture and annotate a screenshot, write a clear report, and create the
+              issue.
+            </p>
+            <details class="walkthrough-transcript">
+              <summary>Read the steps</summary>
+              <ol>
+                <li>
+                  Capture evidence, write a clear report, and create a Jira issue from your browser.
+                </li>
+                <li>
+                  Use your Jira Server / Data Center URL. Jira Cloud is not supported in this
+                  version.
+                </li>
+                <li>
+                  Enter your own token in Settings. The masked value shown here is a fictional
+                  placeholder.
+                </li>
+                <li>
+                  Test connection checks the configured Jira connection. This demo does not contact
+                  a real Jira server.
+                </li>
+                <li>
+                  Set defaults for your project and issue type. You can adjust them for each report.
+                </li>
+                <li>
+                  Save your settings before reporting. Credentials stay in local extension storage.
+                </li>
+                <li>
+                  Open the extension on the affected tab. Capture saves the visible part of the
+                  page.
+                </li>
+                <li>
+                  Review the captured screenshot. Use Annotate to point out the exact problem.
+                </li>
+                <li>Add an arrow to draw attention to the unexpected result.</li>
+                <li>Add a short annotation, then click Save to keep the edited screenshot.</li>
+                <li>
+                  Choose the project and issue type, then write a concise summary of the failure.
+                </li>
+                <li>Write steps to reproduce, the expected result, and what actually happened.</li>
+                <li>
+                  Click Fill environment when you want URL, timestamp, and browser details in this
+                  report.
+                </li>
+                <li>
+                  Network logs, tab video, GIFs and Bug Catcher are optional. Each one has its own
+                  short video.
+                </li>
+                <li>Review the report and attachment choices, then click Create issue.</li>
+                <li>
+                  A successful report shows a clickable issue key. This is a simulated issue, not a
+                  real Jira submission.
+                </li>
+                <li>
+                  test2task for Jira Server / Data Center. Review your evidence before sharing.
+                </li>
+              </ol>
+            </details>
+            <p class="walkthrough-links">
+              <a href="./videos/test2task-walkthrough.mp4" download>Download video (MP4, 3.7 MB)</a
+              ><a href="./videos/test2task-walkthrough.vtt" download>Download captions</a>
+            </p>
+          </div>
+        </article>
+        <div class="video-library">
+          <article class="video-card" id="video-evidence">
+            <video
+              controls
+              playsinline
+              preload="none"
+              width="1920"
+              height="1080"
+              poster="./videos/test2task-evidence-poster.png"
+              aria-label="Logs, tab video and GIF"
+            >
+              <source src="./videos/test2task-evidence.mp4" type="video/mp4" />
+              <track
+                kind="captions"
+                src="./videos/test2task-evidence.vtt"
+                srclang="en"
+                label="English"
+              />
+              Your browser cannot play this video.
+              <a href="./videos/test2task-evidence.mp4">Download video (MP4, 2.4 MB)</a>
+            </video>
+            <div class="video-copy">
+              <h3>Logs, tab video and GIF</h3>
+              <p class="video-meta">52 seconds</p>
+              <p>
+                Record network and console activity, record the tab without audio, convert a clip to
+                GIF, and share only the site storage keys you choose.
+              </p>
+              <details class="walkthrough-transcript">
+                <summary>Read the steps</summary>
+                <ol>
+                  <li>A screenshot shows the result. Logs and video show how you got there.</li>
+                  <li>
+                    The first time, test2task explains what log recording captures before anything
+                    starts.
+                  </li>
+                  <li>
+                    While recording, reproduce the bug. Recording continues even if you close the
+                    popup.
+                  </li>
+                  <li>
+                    Click Stop. The summary shows how many requests failed and how many errors were
+                    logged.
+                  </li>
+                  <li>
+                    Review JSON shows exactly what will be attached. Tokens and passwords are masked
+                    automatically.
+                  </li>
+                  <li>
+                    Screen video records only this tab, with no audio. Stop it when you have shown
+                    the problem.
+                  </li>
+                  <li>
+                    Preview or download the recording, and tick Attach video to add it to the issue.
+                  </li>
+                  <li>
+                    Convert to GIF for a lightweight clip that plays inline in any Jira version.
+                  </li>
+                  <li>
+                    Off by default. Review a masked copy of localStorage and select only the keys
+                    the developer needs.
+                  </li>
+                  <li>
+                    Evidence goes only to your Jira, and only what you select. Review before
+                    sharing.
+                  </li>
+                </ol>
+              </details>
+              <p class="walkthrough-links">
+                <a href="./videos/test2task-evidence.mp4" download>Download video (MP4, 2.4 MB)</a
+                ><a href="./videos/test2task-evidence.vtt" download>Download captions</a>
+              </p>
+            </div>
+          </article>
+          <article class="video-card" id="video-bug-catcher">
+            <video
+              controls
+              playsinline
+              preload="none"
+              width="1920"
+              height="1080"
+              poster="./videos/test2task-bug-catcher-poster.png"
+              aria-label="Bug Catcher: save the last 45 seconds"
+            >
+              <source src="./videos/test2task-bug-catcher.mp4" type="video/mp4" />
+              <track
+                kind="captions"
+                src="./videos/test2task-bug-catcher.vtt"
+                srclang="en"
+                label="English"
+              />
+              Your browser cannot play this video.
+              <a href="./videos/test2task-bug-catcher.mp4">Download video (MP4, 2.1 MB)</a>
+            </video>
+            <div class="video-copy">
+              <h3>Bug Catcher: save the last 45 seconds</h3>
+              <p class="video-meta">47 seconds</p>
+              <p>
+                Keep the last seconds of a tab in memory and save them with one shortcut after a bug
+                appears.
+              </p>
+              <details class="walkthrough-transcript">
+                <summary>Read the steps</summary>
+                <ol>
+                  <li>
+                    Bug Catcher keeps the last 45 seconds of a tab in memory, so you can save a bug
+                    after it happens.
+                  </li>
+                  <li>Open the extension on the tab you are testing and turn Bug Catcher on.</li>
+                  <li>
+                    Older video is discarded continuously. Nothing is stored or sent until you
+                    choose to save. No audio.
+                  </li>
+                  <li>
+                    While it runs, the toolbar icon shows REC. You can close the popup and keep
+                    testing.
+                  </li>
+                  <li>
+                    Press Alt+Shift+B, or click Save in the popup. You can change the shortcut in
+                    Chrome.
+                  </li>
+                  <li>
+                    The clip becomes the current screen recording, ready to preview, download or
+                    convert to GIF.
+                  </li>
+                  <li>
+                    Attach the clip to a new issue, or to an existing issue with Existing issue
+                    mode.
+                  </li>
+                  <li>
+                    Settings let you keep 15 to 90 seconds. Quality adjusts so clips fit Jira’s
+                    attachment limit.
+                  </li>
+                  <li>
+                    Turning it off discards the video in memory. It also turns off by itself when
+                    the tab closes.
+                  </li>
+                </ol>
+              </details>
+              <p class="walkthrough-links">
+                <a href="./videos/test2task-bug-catcher.mp4" download
+                  >Download video (MP4, 2.1 MB)</a
+                ><a href="./videos/test2task-bug-catcher.vtt" download>Download captions</a>
+              </p>
+            </div>
+          </article>
+          <article class="video-card" id="video-existing-issue">
+            <video
+              controls
+              playsinline
+              preload="none"
+              width="1920"
+              height="1080"
+              poster="./videos/test2task-existing-issue-poster.png"
+              aria-label="Add evidence to an existing issue"
+            >
+              <source src="./videos/test2task-existing-issue.mp4" type="video/mp4" />
+              <track
+                kind="captions"
+                src="./videos/test2task-existing-issue.vtt"
+                srclang="en"
+                label="English"
+              />
+              Your browser cannot play this video.
+              <a href="./videos/test2task-existing-issue.mp4">Download video (MP4, 1.5 MB)</a>
+            </video>
+            <div class="video-copy">
+              <h3>Add evidence to an existing issue</h3>
+              <p class="video-meta">37 seconds</p>
+              <p>
+                Attach retest screenshots, video or logs to an issue that already exists, with an
+                optional comment.
+              </p>
+              <details class="walkthrough-transcript">
+                <summary>Read the steps</summary>
+                <ol>
+                  <li>
+                    No need for a new issue: add screenshots, video or logs to the one that already
+                    exists.
+                  </li>
+                  <li>Capture your evidence as usual, then switch the form to Existing issue.</li>
+                  <li>
+                    Enter a key like QA-1042 or paste the link. test2task checks the issue and shows
+                    its summary and status.
+                  </li>
+                  <li>
+                    Write what you found on retest. Images appear as thumbnails in the comment;
+                    other files are linked.
+                  </li>
+                  <li>
+                    Screenshots in the report are uploaded. Tick video, GIF or logs to include them
+                    too.
+                  </li>
+                  <li>
+                    test2task uploads the files, then posts the comment. If only the comment fails,
+                    you can retry it.
+                  </li>
+                  <li>Recent issues in Settings marks the issues you added evidence to.</li>
+                </ol>
+              </details>
+              <p class="walkthrough-links">
+                <a href="./videos/test2task-existing-issue.mp4" download
+                  >Download video (MP4, 1.5 MB)</a
+                ><a href="./videos/test2task-existing-issue.vtt" download>Download captions</a>
+              </p>
+            </div>
+          </article>
+        </div>
+        <p class="video-note">
+          Real extension interface, fictional test data, and simulated Jira responses. No live Jira
+          account is used. For Jira Server / Data Center, not Jira Cloud.
         </p>
-        <details class="walkthrough-transcript">
-          <summary>Read the walkthrough</summary>
-          <ol>
-            <li>
-              <strong>Connect Jira.</strong> In Settings, enter your final HTTPS Jira URL, including
-              a context path such as /jira if required. Use a personal access token where supported.
-              Test the connection, choose a project and issue type, and save your settings.
-            </li>
-            <li>
-              <strong>Capture and annotate.</strong> Open test2task on the affected tab and click
-              Capture. Review the visible-page screenshot. Use Annotate to add arrows or a short
-              label, then save the annotation. Remove screenshots you do not want to send.
-            </li>
-            <li>
-              <strong>Write a clear report.</strong> Enter a concise summary, reproduction steps,
-              expected behavior, and the actual result. Fill environment adds the current tab URL,
-              timestamp, and browser details when you choose.
-            </li>
-            <li>
-              <strong>Choose optional evidence.</strong> You can record network/console logs or
-              active-tab video without audio. Start and stop recording yourself. Review the evidence
-              before explicitly selecting it for attachment. Short videos can also be exported as
-              GIFs.
-            </li>
-            <li>
-              <strong>Create and follow up.</strong> Review the report and attachments, then click
-              Create issue. Open the returned issue-key link. If an attachment fails, check the
-              created issue before submitting another report.
-            </li>
-          </ol>
-        </details>
       </section>
+      <!-- video-guides:end -->
 
       <section id="how-it-works" class="site-section" aria-labelledby="workflow-title">
         <div class="section-intro">
@@ -182,7 +426,7 @@
               <h3>Capture the finding</h3>
               <p>
                 Take a screenshot of the visible tab, record network/console activity, or record tab
-                video without audio. Start and stop recordings yourself.
+                video without audio. Missed the moment? Bug Catcher keeps the last 45 seconds.
               </p>
             </div>
           </li>
@@ -200,11 +444,10 @@
           <li>
             <span class="step-number" aria-hidden="true">04</span>
             <div>
-              <h3>Create the issue</h3>
+              <h3>Create or update the issue</h3>
               <p>
-                Send the report to your configured Jira and open the returned issue link. If an
-                attachment fails, the issue may already exist: check that link before creating
-                another.
+                Send the report to your configured Jira and open the returned issue link, or add the
+                evidence and a comment to an issue that already exists.
               </p>
             </div>
           </li>
@@ -264,6 +507,20 @@
               </dd>
             </div>
             <div>
+              <dt>Bug Catcher</dt>
+              <dd>
+                Keeps the last 45 seconds of a tab in memory. When a bug appears, press Alt+Shift+B
+                to save them as a recording. Nothing is kept or sent before you save.
+              </dd>
+            </div>
+            <div>
+              <dt>Existing issues</dt>
+              <dd>
+                Retested? Add new screenshots, video or logs to an existing issue with a comment
+                that links to them.
+              </dd>
+            </div>
+            <div>
               <dt>Structured reports</dt>
               <dd>
                 Use description templates and defaults, then load additional Jira-required fields
@@ -287,6 +544,11 @@
               <strong>Recording is user-initiated.</strong> The first-use disclosure explains what
               is captured. You can remember approval separately for logs and video; Record is still
               required each time.
+            </li>
+            <li>
+              <strong>Bug Catcher stays in memory.</strong> It is off until you turn it on for a
+              tab. Only the last seconds are kept, nothing is written or sent until you save, and a
+              REC badge shows while it runs.
             </li>
             <li>
               <strong>Diagnostics are reviewable.</strong> Heuristic redaction masks likely
@@ -348,9 +610,29 @@
           <details>
             <summary>What happens when I close the popup?</summary>
             <p>
-              Active log and video recordings continue. Reopen test2task and press Stop, or
-              clear/reset the recording when finished. Closing the popup does not delete saved
-              evidence. Review the recording before selecting it for upload.
+              Active log and video recordings, and Bug Catcher, continue. Reopen test2task and press
+              Stop (or turn Bug Catcher off), or clear/reset the recording when finished. Closing
+              the popup does not delete saved evidence. Review the recording before selecting it for
+              upload.
+            </p>
+          </details>
+          <details>
+            <summary>Does Bug Catcher record all the time?</summary>
+            <p>
+              Only after you turn it on for a tab. While on, it keeps the last 45 seconds (15 to 90,
+              set in Settings) of that tab in memory and discards older video continuously. Nothing
+              is stored or uploaded until you save, and a saved clip is attached only if you select
+              it. It turns off when you turn it off, close the tab, or after 60 minutes without a
+              save.
+            </p>
+          </details>
+          <details>
+            <summary>Can I add evidence to an issue that already exists?</summary>
+            <p>
+              Yes. Switch the form to Existing issue, enter a key such as QA-1042 or paste the issue
+              link, and add an optional comment. test2task checks the issue first, uploads the
+              files, then posts the comment. You need permission to add attachments and comments in
+              that project.
             </p>
           </details>
           <details>
@@ -398,8 +680,8 @@
           <p class="eyebrow">USING TEST2TASK?</p>
           <h2 id="next-title">Start with a connection test.</h2>
           <p>
-            The setup guide covers authentication, your first report, and common recording or upload
-            problems.
+            The setup guide covers authentication, your first report, Bug Catcher, adding evidence
+            to existing issues, and common recording or upload problems.
           </p>
         </div>
         <a class="button" href="./support.html#setup"

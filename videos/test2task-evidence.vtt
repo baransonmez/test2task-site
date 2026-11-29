@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+A screenshot shows the result. Logs and video show how you got there.
+
+00:00:05.000 --> 00:00:10.000
+The first time, test2task explains what log recording captures before anything starts.
+
+00:00:10.000 --> 00:00:15.000
+While recording, reproduce the bug. Recording continues even if you close the popup.
+
+00:00:15.000 --> 00:00:20.000
+Click Stop. The summary shows how many requests failed and how many errors were logged.
+
+00:00:20.000 --> 00:00:26.000
+Review JSON shows exactly what will be attached. Tokens and passwords are masked automatically.
+
+00:00:26.000 --> 00:00:31.000
+Screen video records only this tab, with no audio. Stop it when you have shown the problem.
+
+00:00:31.000 --> 00:00:36.000
+Preview or download the recording, and tick Attach video to add it to the issue.
+
+00:00:36.000 --> 00:00:41.000
+Convert to GIF for a lightweight clip that plays inline in any Jira version.
+
+00:00:41.000 --> 00:00:47.000
+Off by default. Review a masked copy of localStorage and select only the keys the developer needs.
+
+00:00:47.000 --> 00:00:52.000
+Evidence goes only to your Jira, and only what you select. Review before sharing.
