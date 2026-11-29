@@ -48,9 +48,9 @@
       </p>
       <nav class="guide-nav" aria-label="Guide sections">
         <a href="#setup">Connect Jira</a><a href="#first-report">First report</a
-        ><a href="#recording">Recording</a><a href="#bug-catcher">Bug Catcher</a
-        ><a href="#existing-issue">Existing issues</a><a href="#troubleshooting">Troubleshooting</a
-        ><a href="#contact">Get help</a>
+        ><a href="#recording">Recording</a><a href="#steps">Steps</a
+        ><a href="#bug-catcher">Bug Catcher</a><a href="#existing-issue">Existing issues</a
+        ><a href="#troubleshooting">Troubleshooting</a><a href="#contact">Get help</a>
       </nav>
 
       <section id="setup" aria-labelledby="setup-title">
@@ -150,6 +150,22 @@
         <p>
           Credential redaction is heuristic, not complete. It does not redact screenshots or video.
           Review all evidence and avoid uploading secrets or personal information.
+        </p>
+      </section>
+
+      <section id="steps" aria-labelledby="steps-title">
+        <h2 id="steps-title">Reproduction steps</h2>
+        <p>
+          While network and console logs record, test2task also writes down what you do: pages you
+          open or reload, buttons and links you click, text you type, and options you choose,
+          including inside iframes. When you stop, the steps appear under Log recording; click
+          <strong>Add steps to report</strong> to fill the Steps to Reproduce section without losing
+          what you wrote. <a href="./#video-steps">Watch the reproduction steps video</a>.
+        </p>
+        <p class="hint">
+          Passwords, emails, phone and card numbers and similar fields are always shown as
+          &ldquo;value hidden&rdquo;. In Settings &rarr; Recording filters you can leave typed text
+          out of steps, or turn step recording off.
         </p>
       </section>
 

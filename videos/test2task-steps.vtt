@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+While log recording runs, test2task turns your clicks, typing and page loads into reproduction steps.
+
+00:00:06.000 --> 00:00:12.000
+The disclosure explains that your steps are recorded too. Sensitive fields are always hidden.
+
+00:00:12.000 --> 00:00:17.000
+Clicks, typing, search boxes, dropdowns, checkboxes and reloads are noted, even inside iframes.
+
+00:00:17.000 --> 00:00:23.000
+Stop the recording to see the steps. Passwords, emails and card numbers appear as value hidden.
+
+00:00:23.000 --> 00:00:29.000
+Add steps to report fills the Steps to Reproduce section without overwriting what you wrote.
+
+00:00:29.000 --> 00:00:34.000
+Settings let you keep steps without typed text, or turn step recording off.
