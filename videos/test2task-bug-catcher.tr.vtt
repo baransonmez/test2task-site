@@ -15,14 +15,17 @@ Eski görüntüler sürekli silinir. Siz kaydetmeden hiçbir şey saklanmaz ya d
 00:00:22.000 --> 00:00:27.000
 Alt+Shift+B’ye basın ya da pencereden kaydedin. Kısayolu Chrome ayarlarından değiştirebilirsiniz.
 
-00:00:27.000 --> 00:00:32.000
+00:00:27.000 --> 00:00:33.000
+Log ve adım seçeneği açıkken aynı saniyelerin tekrarlama adımları, konsol hataları ve ağ istekleri de kaydedilir; rapora eklemeye hazırdır.
+
+00:00:33.000 --> 00:00:38.000
 Klip, ekran kaydı olarak hazır: izleyebilir, indirebilir ya da GIF’e dönüştürebilirsiniz.
 
-00:00:32.000 --> 00:00:37.000
+00:00:38.000 --> 00:00:43.000
 Klibi yeni bir talebe ya da Mevcut talep moduyla var olan bir talebe ekleyin.
 
-00:00:37.000 --> 00:00:42.000
-Ayarlar’dan 15 ile 90 saniye arasında seçim yapın. Kalite, klip Jira’nın dosya sınırına sığacak şekilde ayarlanır.
+00:00:43.000 --> 00:00:49.000
+Ayarlar’dan 15-90 saniye seçebilir, log ve adımları da ekleyebilirsiniz. Bunlar tutulurken Chrome bir hata ayıklama uyarısı gösterir.
 
-00:00:42.000 --> 00:00:47.000
+00:00:49.000 --> 00:00:54.000
 Kapattığınızda bellekteki görüntü silinir. Sekme kapandığında da kendiliğinden kapanır.
